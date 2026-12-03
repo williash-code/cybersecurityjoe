@@ -62,11 +62,12 @@ document.addEventListener('DOMContentLoaded', () => {
       const yNum = parseInt(m.year, 10) || minYear;
       const rawPct = ((yNum - minYear) / (maxYear - minYear)) * 100;
       const posClass = idx % 2 === 0 ? 'top' : 'bottom';
+      const targetId = m.id || m.year;
       return `
         <button
           type="button"
           class="tg-node ${posClass} ${isMatch ? 'active' : 'dimmed'}"
-          data-scroll-year="${escapeHtml(m.year)}"
+          data-scroll-year="${escapeHtml(targetId)}"
           style="--era-color: ${meta.color}; --node-pct: ${rawPct.toFixed(1)}%;"
           title="${escapeHtml(m.year)}: ${escapeHtml(m.title)}"
           aria-label="Jump to ${escapeHtml(m.year)}: ${escapeHtml(m.title)}"
@@ -165,7 +166,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const meta = ERA_META[milestone.era] || ERA_META.dawn;
       const itemEl = document.createElement('div');
       itemEl.className = 'timeline-item';
-      itemEl.id = milestone.year;
+      itemEl.id = milestone.id || milestone.year;
 
       itemEl.innerHTML = `
         <div class="timeline-node" style="border-color: ${meta.color};" aria-hidden="true"></div>
