@@ -37,7 +37,8 @@ function renderSingleArticle() {
   }
 
   // Update Page Title and SEO Meta Tags Dynamically
-  document.title = `${post.seoTitle || post.title} | CyberSecurityJoe`;
+  const rawTitle = post.seoTitle || post.title;
+  document.title = rawTitle.includes('CyberSecurityJoe') ? rawTitle : `${rawTitle} | CyberSecurityJoe`;
   const metaDesc = document.querySelector('meta[name="description"]');
   if (metaDesc) metaDesc.setAttribute('content', post.metaDescription);
 

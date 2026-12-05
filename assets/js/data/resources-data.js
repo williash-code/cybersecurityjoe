@@ -442,7 +442,7 @@ Signature 4: ____________________________ Date: ______________
       <h3>The Vision</h3>
       <p>To truly understand cybersecurity today, one must understand how our connected world was born. From the academic innocence of the early ARPANET protocols to the explosive commercial web of the 1990s and state-sponsored espionage, the Codex brings historical cyber events to life through human storytelling.</p>
 
-      <h3>What Inside the Codex</h3>
+      <h3>What's Inside the Codex</h3>
       <ul>
         <li><strong>Over 60 Curated Milestones:</strong> Featuring declassified historical notes, direct quotes from network pioneers, and technical anatomy explained in plain language.</li>
         <li><strong>Era-by-Era Audio & Video Commentary:</strong> Shane's contextual breakdown explaining how each historical breach directly shaped the security settings on your modern smartphone.</li>
