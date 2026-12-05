@@ -4,14 +4,14 @@
 }
 
 http://www.cybersecurityjoe.com, http://cybersecurityjoe.com, http://2.25.150.251 {
-    reverse_proxy web:80
+    reverse_proxy 127.0.0.1:8082
 }
 
 www.cybersecurityjoe.com, cybersecurityjoe.com {
-    reverse_proxy web:80
+    reverse_proxy 127.0.0.1:8082
 }
 
 mail.cybersecurityjoe.com {
-    reverse_proxy host.docker.internal:8081
+    reverse_proxy 127.0.0.1:8081
 }
 
