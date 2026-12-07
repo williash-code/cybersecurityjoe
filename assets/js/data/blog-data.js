@@ -5,6 +5,131 @@
 
 const CS_BLOG_DATA = [
   {
+    title: "800% More Attacks and 2-Hour Exploits: How AI Is Changing Software Bugs—and How to Stay Safe",
+    slug: "ai-infrastructure-attacks-java4shell-honeytokens-defense-2026",
+    author: {
+      name: "CyberSecurity Joe",
+      role: "Information Systems Security Manager (ISSM)",
+      avatar: "assets/images/logo.png"
+    },
+    publishDate: "December 7, 2026",
+    isoDate: "2026-12-07",
+    readTime: "7 min read",
+    isFeatured: true,
+    categories: ["AI Safety", "Everyday Defense"],
+    tags: ["AI Security", "Java4Shell", "Honeytokens", "Vulnerability Management", "MCP"],
+    featuredImage: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80",
+    excerpt: "AWS recorded an 800% surge in attacks targeting AI servers, while researchers used an AI coding agent to find and exploit a critical Java flaw in just three hours for under $200. Here is what changed—and 4 simple defenses that actually work.",
+    seoTitle: "800% More Attacks & 2-Hour Exploits: AI Security Lessons | CyberSecurityJoe",
+    metaDescription: "Learn how AI is accelerating bug discovery like Java4Shell, why attackers target AI gateways, and how honeytokens and 'vibe uncoding' help defenders.",
+    fullArticle: `
+      <p class="lead">If you read the AI newsletters over the past few days, one theme stood out above all the model launches and billion-dollar valuations: both attackers and defenders are now using AI to find software weaknesses at machine speed. Between an 800% spike in attacks aimed at AI systems and a critical Java bug uncovered for less than $200 in AI tokens, the rules of software defense just shifted—and everyday teams need to know what actually matters.</p>
+
+      <p>Before the headlines make it sound like nothing is safe anymore, let us look at what really happened—and why the smartest defenders are already turning AI's own speed into a shield.</p>
+
+      <h2>1. What Changed: Faster Bug Hunting and New Targets</h2>
+      <p>Two reports from the first week of December 2026 put hard numbers behind what security teams have been warning about all year:</p>
+      <ul>
+        <li><strong>Attackers Are Aiming Straight at AI Infrastructure:</strong> Amazon Web Services (AWS) reported that its MadPot honeypot network saw an <strong>800% jump</strong> in exploit attempts against AI systems between Q1 and Q3 2026—ten times the growth rate of attacks on traditional software. The median time for an attack to hit a newly exposed AI sensor dropped from 19.5 hours in 2024 to just <strong>107 minutes</strong>, and one AI agent attempted an autonomous intrusion in under 13 minutes. The top targets? Inference servers, model gateways, and Model Context Protocol (MCP) servers.</li>
+        <li><strong>Java4Shell Proved How Cheap Bug Discovery Has Become:</strong> Security startup Calif disclosed <em>Java4Shell</em>, a memory-corruption flaw in OpenJDK's Base64 decoder affecting modern Intel and AMD server chips (including widely used tools like Jira, Confluence, Jenkins, and Keycloak). Using OpenAI's coding agent Codex with a security-tuned model (GPT-6 Cyber), a researcher found the bug in about an hour and built a working exploit in two more—spending <strong>less than $200 in tokens</strong>. Oracle and OpenJDK shipped fixes on November 17, and CISA urged immediate patching.</li>
+      </ul>
+
+      <p>Think of it like home security: burglars used to walk down a street jiggling doorknobs by hand. Now they have automated drones checking every window in minutes—especially the new smart-home hubs (AI gateways and MCP servers) that people just plugged in.</p>
+
+      <h2>2. How Defenders Are Fighting Back: Honeytokens, Sandboxes, and "Vibe Uncoding"</h2>
+      <p>The good news is that defensive AI and clever architecture are advancing just as fast. Across this week's research and industry announcements, three practical defensive ideas stood out:</p>
+      <ul>
+        <li><strong>Containing Agents with Honeytokens:</strong> Anthropic published research on using <em>honeytokens</em>—tiny, realistic-looking decoy secrets or files planted inside an environment. If an AI agent (or an attacker piloting one) tries to snoop outside its assigned lane or escape its sandbox, touching the decoy immediately trips an alarm and halts the session.</li>
+        <li><strong>"Vibe Uncoding" to Shrink the Target:</strong> After finding Java4Shell inside old, hand-tuned low-level code, Calif recommended a practice they call <em>vibe uncoding</em>: using AI assistants not just to write new features, but to identify and delete unused legacy code, extra plugins, and dead endpoints that attackers love to probe.</li>
+        <li><strong>Responsible Cryptography &amp; Gated Access:</strong> In a rare joint statement, OpenAI and Anthropic noted they independently spotted weaknesses in some internet cryptography while testing unreleased models—confirming there is no immediate public threat and NIST's post-quantum standards remain solid. Meanwhile, DeepSeek warned it may limit open-weight releases of its strongest models over cyberattack concerns, and OpenAI restricted advanced vulnerability-chaining capabilities to vetted security organizations.</li>
+      </ul>
+
+      <div class="article-callout">
+        <strong>The CyberSecurity Joe Rule on AI Speed:</strong><br>
+        You cannot out-type an automated scanner, and you do not need to. Shrink what you expose, patch the software you actually need, and put tripwires around everything else.
+      </div>
+
+      <h2>4 Practical Steps You Can Take This Week</h2>
+      <ol>
+        <li><strong>Patch Java and Core Business Apps Immediately:</strong> If you or your business run Java 17, 21, 25, or 27—or tools like Jira, Confluence, Jenkins, or Keycloak—verify that the November 2026 OpenJDK/Oracle security updates are installed.</li>
+        <li><strong>Lock Down AI Gateways and MCP Servers:</strong> Never leave a local model server, inference gateway, or MCP tool endpoint exposed directly to the public internet without authentication, a firewall, or VPN protection.</li>
+        <li><strong>Practice "Vibe Uncoding" on Your Own Setup:</strong> Audit your website plugins, browser extensions, and server packages. Removing one forgotten plugin eliminates every future bug inside it.</li>
+        <li><strong>Use Canary Tripwires:</strong> Whether it is a decoy API key in a developer folder or alert notifications on admin logins, simple tripwires catch unauthorized snooping in minutes instead of months.</li>
+      </ol>
+
+      <div class="article-summary-box">
+        <h3>Key Takeaways</h3>
+        <ul>
+          <li>Attacks targeting AI gateways, inference servers, and MCP servers surged 800% in 2026, with probes hitting new systems in under two hours.</li>
+          <li>AI coding agents can now uncover complex flaws like Java4Shell in hours for under $200, making rapid patching and removing unused code ("vibe uncoding") essential.</li>
+          <li>Defensive layers—like Anthropic's honeytokens, strict network boundaries, and timely updates—keep both human and AI-driven threats in check.</li>
+        </ul>
+      </div>
+    `
+  },
+  {
+    title: "Can You Trust AI's 'A+' Grades—and What Happens When AI Solves Math Humans Can't Read?",
+    slug: "ai-benchmarks-formal-verification-lean-trust-guide-2026",
+    author: {
+      name: "CyberSecurity Joe",
+      role: "Information Systems Security Manager (ISSM)",
+      avatar: "assets/images/logo.png"
+    },
+    publishDate: "December 7, 2026",
+    isoDate: "2026-12-07",
+    readTime: "6 min read",
+    isFeatured: true,
+    categories: ["AI Safety", "How-To"],
+    tags: ["AI Benchmarks", "Formal Verification", "Lean", "AI Trust", "DeepLearning"],
+    featuredImage: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
+    excerpt: "New research shows official AI benchmarks misgrade nearly half of certain tasks, even as AI models help prove century-old math theorems in code humans struggle to read. Here is how to tell real reliability from leaderboard hype.",
+    seoTitle: "Can You Trust AI Benchmarks? A Plain-English Guide to Verification | CyberSecurityJoe",
+    metaDescription: "Discover why AI benchmark scores can mislead, how formal verification tools like Lean check AI math, and 4 habits to verify AI outputs in daily life.",
+    fullArticle: `
+      <p class="lead">Every week brings a fresh wave of charts claiming a new AI model is "number one" on some leaderboard—right alongside headlines about AI cracking century-old math problems or powering 100 trillion tokens a month. Yet a closer look at this week's AI research reveals an uncomfortable truth: even the official tests used to grade AI are often wrong, and when AI <em>does</em> solve something monumental, humans may not be able to read how it got there.</p>
+
+      <p>For everyday users, business owners, and IT teams, this raises a practical question: if you cannot blindly trust a benchmark score or a confident answer, how do you know when an AI tool is actually reliable?</p>
+
+      <h2>1. The "Broken Yardstick" Problem in AI Benchmarks</h2>
+      <p>A widely discussed study highlighted this week—<em>Benchmarking the Benchmarks</em>—audited the automated grading scripts behind popular AI tests like Terminal-Bench and Harvey LAB. The findings were startling: official benchmark verifiers <strong>failed to approve nearly 30% of valid solutions</strong> and <strong>mistakenly passed 21% of faulty ones</strong>.</p>
+
+      <p>Even worse, trying to patch those grading scripts often introduced new errors. Imagine a driving test where the instructor randomly fails good drivers and passes people who ran a red light. A high score on that test tells you very little about who is actually safe on the highway.</p>
+
+      <p>Meanwhile, independent safety evaluators at Apollo Research raised concerns that OpenAI restricted their access to a narrow slice of model training (a claim OpenAI disputed), reminding everyone that independent testing is still hard to come by.</p>
+
+      <h2>2. Machine-Checked Truth vs. Plausible-Sounding Guesses</h2>
+      <p>At the exact same time, researchers showed what happens when AI is paired with <strong>formal verification</strong>—software that checks every single logical step like a ruthless math referee:</p>
+      <ul>
+        <li><strong>The Generalized Riemann Hypothesis:</strong> Anthropic researcher Levent Alpöge used an unreleased Claude model to construct a formal proof of the Generalized Riemann Hypothesis, a 167-year-old unsolved problem in number theory. The proof was checked and accepted by <em>Lean</em>, a computer-verified proof language—starting at 17 million lines of code before being trimmed to 300,000 lines. Yet mathematicians noted a catch: the proof is so massive and machine-generated that humans still cannot easily read or understand <em>why</em> it works.</li>
+        <li><strong>Unverified vs. Verified Claims:</strong> Around the same time, Google DeepMind open-sourced <em>Formal Papers</em> (math and computer science papers translated into Lean so computers can verify every step), while OpenAI posted an AI-written math preprint claiming to disprove the smooth 4D Poincaré conjecture—explicitly cautioning that unverified AI math results can still contain errors.</li>
+        <li><strong>Checking Physics in AI Video:</strong> In a similar spirit, researchers from CMU, Georgia Tech, Northeastern, and Adobe built <em>VeriPhy</em>, a system that checks whether AI-generated videos obey basic physics—like a basketball bouncing off a wall instead of passing through it—and returns frame-by-frame evidence instead of a single vague quality score.</li>
+      </ul>
+
+      <div class="article-callout">
+        <strong>The CyberSecurity Joe Rule on AI Confidence:</strong><br>
+        A high benchmark score or a fluent paragraph is not proof. Real trust comes from <strong>verifiable receipts</strong>—unit tests that pass, calculations you can check, or primary sources you can open yourself.
+      </div>
+
+      <h2>4 Habits to Verify AI Output Without Being a Mathematician</h2>
+      <ol>
+        <li><strong>Ignore "Leaderboard Hype" and Test on Your Own Work:</strong> Do not pick an AI tool solely because it scored 2 points higher on a public chart. Test it on five real tasks from your own inbox, spreadsheet, or codebase.</li>
+        <li><strong>Ask for Receipts, Not Just Answers:</strong> Whenever AI summarizes a policy, writes a formula, or cites a statistic, ask it to show the exact quote, line number, or calculation steps—and spot-check them yourself.</li>
+        <li><strong>Use Deterministic Checks for Important Work:</strong> Let AI draft code, spreadsheets, or checklists, but rely on deterministic tools (like compilers, spellcheckers, calculators, or formal validators) to verify the final result.</li>
+        <li><strong>Keep a Human in the Loop for High-Stakes Decisions:</strong> Just as mathematicians will spend years unpacking a 300,000-line AI proof, never sign a contract, send a legal notice, or deploy a security change you do not personally understand.</li>
+      </ol>
+
+      <div class="article-summary-box">
+        <h3>Key Takeaways</h3>
+        <ul>
+          <li>Official AI benchmark graders can misclassify up to 30% of valid answers and pass 21% of faulty ones, making real-world testing essential.</li>
+          <li>Formal verification tools like Lean and physics checkers like VeriPhy show the future of AI trust: step-by-step evidence instead of a single opaque score.</li>
+          <li>Always pair AI speed with human review and deterministic checks before relying on results for business, legal, or security decisions.</li>
+        </ul>
+      </div>
+    `
+  },
+
+  {
     title: "Password Managers, AI Coding Plugins, and Local Models: Lessons from a Turbulent Week in Security",
     slug: "password-managers-ai-plugins-supply-chain-defense-2026",
     author: {
