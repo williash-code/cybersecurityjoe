@@ -13,9 +13,11 @@ www.cybersecurityjoe.com, cybersecurityjoe.com {
 
 mail.cybersecurityjoe.com {
     reverse_proxy https://127.0.0.1:8443 {
+        header_up Host {host}
+        header_up X-Real-IP {remote_host}
+        header_up X-Forwarded-Port 443
         transport http {
             tls_insecure_skip_verify
         }
     }
 }
-
