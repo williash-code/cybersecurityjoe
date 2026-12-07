@@ -5,6 +5,123 @@
 
 const CS_BLOG_DATA = [
   {
+    title: "What Is ARTEX AI—and Why Can an Automated Agent Compromise a Network in 19 Minutes?",
+    slug: "artex-ai-autonomous-pentesting-defense-guide-2026",
+    author: {
+      name: "CyberSecurity Joe",
+      role: "Information Systems Security Manager (ISSM)",
+      avatar: "assets/images/logo.png"
+    },
+    publishDate: "December 7, 2026",
+    isoDate: "2026-12-07",
+    readTime: "7 min read",
+    isFeatured: true,
+    categories: ["AI Safety", "Everyday Defense"],
+    tags: ["ARTEX AI", "Autonomous Agents", "Active Directory", "Network Defense", "Misconfigurations"],
+    featuredImage: "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?auto=format&fit=crop&w=1200&q=80",
+    excerpt: "Originally built for legitimate security testing, the open-source ARTEX AI framework has sparked emergency alerts from the FBI and Microsoft after attackers used it to breach networks in minutes. Here is how it works—and why basic hygiene still stops it.",
+    seoTitle: "What Is ARTEX AI? How It Works & How to Defend Against It | CyberSecurityJoe",
+    metaDescription: "Learn what ARTEX AI is, why the FBI and Microsoft warned about its weaponization, what a 19-minute Active Directory test revealed, and 4 defenses that stop it.",
+    fullArticle: `
+      <p class="lead">If you saw emergency cybersecurity alerts mentioning <strong>ARTEX</strong> (often called <em>Artex AI</em>) this fall, you might be wondering whether hackers suddenly unlocked a sci-fi superweapon. The reality is both sobering and strangely reassuring: ARTEX does not invent magical new hacks—it simply automates the same old mistakes at machine speed.</p>
+
+      <p>Understanding what ARTEX actually does—and what it <em>cannot</em> do—shows why everyday security fundamentals still decide who wins.</p>
+
+      <h2>1. From Open-Source Testing Tool to Global Cyber Alert</h2>
+      <p>Written in Go and released on GitHub in July 2026, ARTEX was created by an independent developer as an AI-driven penetration testing framework. Instead of typing every network command by hand, a tester could type a plain-English goal—such as <em>"find targets, look for vulnerabilities, and gain access"</em>—and plug in any major language model to drive the reconnaissance, credential testing, and exploitation loop.</p>
+
+      <p>The problem? Attackers loved it too. By October 2026, the original developer took down the official repository after widespread reports of malicious abuse. Even after the takedown, community forks, archived copies, and commercialized spin-offs (like <em>ARTEX PRO</em>) kept spreading—and researchers even found thousands of poorly secured ARTEX consoles exposed online.</p>
+
+      <p>Emergency advisories from the FBI, Canada's cyber center, CERT-EU, and Microsoft Threat Intelligence linked ARTEX-driven campaigns to both state-sponsored groups and financially motivated gangs, including financial sector breaches in South Korea, supply-chain attacks on ConnectWise Cloud Backup customers, and probing across telecom, energy, and government networks.</p>
+
+      <h2>2. The 19-Minute Wake-Up Call: Speed vs. Novelty</h2>
+      <p>What makes ARTEX dangerous is <strong>speed</strong>, not magic. In a recent lab test reported by SlashID, researchers pointed ARTEX and a simple agent loop at a multi-domain Active Directory network 22 times. The AI agents took over the first domain in a <strong>median of 19 minutes</strong>—with only about 10 minutes of warning before the domain fell.</p>
+
+      <p>Yet look closely at <em>how</em> the agents broke in. They did not use exotic zero-days. They chained together classic, preventable weak spots: an exposed web shell, a local admin password reused across systems, and misconfigured certificate templates. Think of ARTEX like a robot locksmith that tries every unlocked window and spare key under the doormat in 15 minutes instead of 15 days.</p>
+
+      <div class="article-callout">
+        <strong>The CyberSecurity Joe Rule on Autonomous Attack Tools:</strong><br>
+        AI attack frameworks like ARTEX thrive on old misconfigurations and reused passwords. When you close the basics, the robot has nothing to chain together.
+      </div>
+
+      <h2>4 Practical Steps to Stop Machine-Speed Intrusions</h2>
+      <ol>
+        <li><strong>Eliminate Reused Local Admin Passwords:</strong> Use tools like Microsoft LAPS (Local Administrator Password Solution) so every computer has a unique, automatically rotated local admin password—and never reuse that password on domain or cloud admin accounts.</li>
+        <li><strong>Lock Down Identity &amp; Certificate Templates:</strong> Audit Active Directory, certificate authorities, and legacy protocols (like RC4). Treat anything that can mint admin credentials as Tier-0 crown jewels.</li>
+        <li><strong>Enforce MFA and Shorten Alert Response Times:</strong> Because an automated agent can move across a network in under 20 minutes, human-only overnight ticket queues are too slow. Enable automated session revocation and real-time MFA prompts for admin logins.</li>
+        <li><strong>Patch Exposed Web Apps and Backup Portals:</strong> Keep remote management, backup, and web-facing consoles behind a VPN or zero-trust gateway so automated scanners never see them in the first place.</li>
+      </ol>
+
+      <div class="article-summary-box">
+        <h3>Key Takeaways</h3>
+        <ul>
+          <li>ARTEX AI is an open-source, model-agnostic autonomous testing framework that was taken down in October 2026 after widespread abuse by cybercriminals and state-backed groups.</li>
+          <li>Tests show AI agents can compromise misconfigured networks in under 20 minutes, but they rely on classic weak spots like reused passwords and exposed consoles.</li>
+          <li>Unique local admin passwords, MFA, locked-down identity systems, and automated alerts neutralize the speed advantage of AI-driven attackers.</li>
+        </ul>
+      </div>
+    `
+  },
+  {
+    title: "Why the FBI Is Warning About Quantum Computing and AI Encryption—and What You Should Do Now",
+    slug: "fbi-quantum-computing-ai-encryption-pqc-guide-2026",
+    author: {
+      name: "CyberSecurity Joe",
+      role: "Information Systems Security Manager (ISSM)",
+      avatar: "assets/images/logo.png"
+    },
+    publishDate: "December 7, 2026",
+    isoDate: "2026-12-07",
+    readTime: "6 min read",
+    isFeatured: true,
+    categories: ["Everyday Defense", "AI Safety"],
+    tags: ["Quantum Computing", "FBI Warning", "Encryption", "Post-Quantum Cryptography", "Privacy"],
+    featuredImage: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80",
+    excerpt: "In December 2026, the FBI, NSA, and CISA urged organizations to accelerate their move to post-quantum encryption after new AI cryptanalysis discoveries. Here is what the warning really means—and why your bank logins are not broken today.",
+    seoTitle: "FBI Warning on Quantum Computing & AI Encryption Explained | CyberSecurityJoe",
+    metaDescription: "Understand the December 2026 FBI, NSA, and CISA warning on quantum computing, AI cryptanalysis, 'Harvest Now, Decrypt Later' attacks, and how post-quantum cryptography protects you.",
+    fullArticle: `
+      <p class="lead">Headlines about the FBI warning on quantum computing and encryption can make it sound like every password, bank account, and private message on the internet is about to crack open overnight. Let us take a breath and look at what federal agencies and major tech companies actually said in December 2026—and why the real message is <strong>prepare early, not panic</strong>.</p>
+
+      <p>The short version: today's everyday internet locks are still holding, but the timeline for upgrading them just got shorter.</p>
+
+      <h2>1. Why the FBI, NSA, and CISA Spoke Up Now</h2>
+      <p>In early December 2026, the NSA, CISA, and the White House Office of the National Cyber Director (ONCD) issued coordinated advisories after frontier AI labs—including OpenAI and Anthropic—responsibly disclosed mathematical weaknesses discovered while testing unreleased AI models. Alongside that, Brett Leatherman, operations director of the FBI's Cyber Branch, publicly urged organizations to evaluate and adopt <strong>post-quantum cryptography (PQC)</strong> sooner rather than later.</p>
+
+      <p>In a rare show of alignment, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle backed the government's call to accelerate the shift to post-quantum standards. Even browser and operating system makers are moving: Google announced Chrome will stop trusting legacy ECDSA P-256 certificate authority keys by March 2027, and OpenSSH has begun preferring hybrid post-quantum signatures.</p>
+
+      <p>Critically, U.S. officials emphasized that these AI-assisted findings do <strong>not</strong> cause an immediate collapse of internet encryption, and NIST's newly standardized post-quantum algorithms remain strong.</p>
+
+      <h2>2. The Real Risk Today: "Harvest Now, Decrypt Later"</h2>
+      <p>If future quantum computers and advanced AI are not breaking your encrypted traffic today, why act now? Because of a strategy security experts call <strong>Harvest Now, Decrypt Later</strong>.</p>
+
+      <p>Imagine an adversary recording locked safes today, knowing they cannot open them yet—and storing them in a warehouse until a master key is invented in a few years. For a one-time dinner reservation, that does not matter. For medical records, legal contracts, intellectual property, or government secrets that must stay private for 10 or 20 years, waiting until "Q-Day" is already too late.</p>
+
+      <div class="article-callout">
+        <strong>The CyberSecurity Joe Rule on Quantum Threats:</strong><br>
+        Do not panic about your everyday logins today—strong passwords and MFA still protect you right now. Instead, make sure the apps, browsers, and businesses holding your long-term secrets are actively upgrading to post-quantum encryption.
+      </div>
+
+      <h2>4 Practical Steps for Everyday Users and Small Businesses</h2>
+      <ol>
+        <li><strong>Keep Your Browsers, Phones, and VPNs Auto-Updated:</strong> Major vendors (Apple, Google, Microsoft, Cloudflare) are quietly rolling out post-quantum encryption under the hood. Installing updates is the easiest way to get quantum-resistant protection automatically.</li>
+        <li><strong>Inventory Where Long-Term Secrets Live:</strong> If you run a business, list which systems store data that must stay confidential for 5–20 years (customer health records, tax files, proprietary designs) and ask your cloud and VPN vendors for their NIST PQC roadmap.</li>
+        <li><strong>Watch Certificate &amp; Key Deprecations:</strong> IT teams should plan ahead for upcoming browser and server transitions—such as Chrome's March 2027 P-256 CA cutoff and OpenSSH's hybrid key updates—so upgrades happen smoothly instead of breaking logins.</li>
+        <li><strong>Do Not Skip Today's Basics for Tomorrow's Threats:</strong> Quantum computers are not guessing your email password—phishing and reused passwords are. Keep app-based MFA or hardware passkeys turned on everywhere.</li>
+      </ol>
+
+      <div class="article-summary-box">
+        <h3>Key Takeaways</h3>
+        <ul>
+          <li>The December 2026 FBI, NSA, and CISA advisories urge faster adoption of post-quantum cryptography after AI-assisted cryptanalysis discoveries, though current encryption is not broken today.</li>
+          <li>The biggest immediate concern is "Harvest Now, Decrypt Later"—attackers storing encrypted sensitive data now to unlock years from now.</li>
+          <li>Staying on automatic software updates, planning vendor PQC upgrades, and keeping MFA enabled protect both your present and future data.</li>
+        </ul>
+      </div>
+    `
+  },
+
+  {
     title: "800% More Attacks and 2-Hour Exploits: How AI Is Changing Software Bugs—and How to Stay Safe",
     slug: "ai-infrastructure-attacks-java4shell-honeytokens-defense-2026",
     author: {
