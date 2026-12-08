@@ -11,7 +11,7 @@ www.cybersecurityjoe.com, cybersecurityjoe.com {
     reverse_proxy 127.0.0.1:8082
 }
 
-mail.cybersecurityjoe.com, mail.chrisjohnarts.com, mail.mazzyblue.com, mail.manassasartguild.com, mail.pbsstudios.com, mail.foxandtherose.com {
+mail.cybersecurityjoe.com, mail.chrisjohnarts.com, mail.mazzyblue.com, mail.manassasartguild.com, mail.pbsstudios.com, mail.foxandtherose.com, mail.christineeber.com, mail.foxandtherosetherapy.com {
     reverse_proxy https://127.0.0.1:8443 {
         header_up Host {host}
         header_up X-Real-IP {remote_host}
