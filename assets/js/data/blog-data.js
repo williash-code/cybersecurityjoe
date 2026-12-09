@@ -5,6 +5,66 @@
 
 const CS_BLOG_DATA = [
   {
+    title: "GTA VI on PS5: Launch Details, Hardware Reality, and How to Stay Safe From Launch-Window Scams",
+    slug: "gta-vi-ps5-release-guide-and-scam-protection-2026",
+    author: {
+      name: "CyberSecurity Joe",
+      role: "Information Systems Security Manager (ISSM)",
+      avatar: "assets/images/logo.png"
+    },
+    publishDate: "December 9, 2026",
+    isoDate: "2026-12-09",
+    readTime: "6 min read",
+    isFeatured: true,
+    categories: ["Everyday Defense", "How-To"],
+    tags: ["GTA VI", "PS5", "PS5 Pro", "Gaming Security", "Scam Prevention"],
+    featuredImage: "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&w=1200&q=80",
+    excerpt: "Grand Theft Auto VI launched on PlayStation 5 on November 19, 2026—bringing a massive 212 GB install, a 30 FPS console target, and a wave of scalper and phishing scams. Here is what PS5 players need to know.",
+    seoTitle: "GTA VI on PS5: Release Details & Scam Protection Guide | CyberSecurityJoe",
+    metaDescription: "Everything PS5 players need to know about the November 19, 2026 GTA VI launch—storage, PS5 Pro performance, pricing, our YouTube playlist, and how to avoid launch scams.",
+    fullArticle: `
+      <p class="lead">After more than a decade of anticipation, <strong>Grand Theft Auto VI</strong> officially arrived on <strong>PlayStation 5</strong> on <strong>November 19, 2026</strong>. Returning players to the neon-drenched streets of Vice City and the wider state of Leonida with protagonists Jason and Lucia, the launch has been one of the biggest entertainment events of the decade—and, predictably, a magnet for hype, hardware shortages, and online scams.</p>
+
+      <p>Whether you are clearing space on your PS5 SSD for your first playthrough or watching gameplay highlights on our <a href="https://youtube.com/playlist?list=PLGp2I2K1rFCc&si=lC9RnkJ9w7B4QpEe" target="_blank" rel="noopener noreferrer">GTA VI YouTube playlist</a>, here is a clear, no-nonsense breakdown of how the PS5 release actually runs, what it costs, and how to protect your PlayStation account and wallet during the launch rush.</p>
+
+      <h2>1. The PS5 Launch Reality: Storage, Pricing, and Frame Rates</h2>
+      <p>Before you hit download, there are a few practical numbers every PS5 owner should plan around:</p>
+      <ul>
+        <li><strong>Massive Storage Footprint:</strong> Plan ahead for roughly <strong>212 GB</strong> of free SSD space for the full digital installation.</li>
+        <li><strong>Editions &amp; Pricing:</strong> Rockstar launched with a <strong>$79.99 Standard Edition</strong> and a <strong>$99.99 Ultimate Edition</strong> (with extra digital content).</li>
+        <li><strong>Single-Player First:</strong> Day-one access is focused entirely on the story campaign. The standalone multiplayer component (GTA 6 Online) is slated to arrive separately, targeting summer 2027.</li>
+        <li><strong>No PC Version Yet:</strong> The launch is strictly on current-generation consoles (PS5, PS5 Pro, and Xbox Series X|S), with no PC release date announced yet.</li>
+      </ul>
+
+      <p>On the performance side, Rockstar targets <strong>30 frames per second (FPS)</strong> across both the base PS5 and the PS5 Pro—there is no 60 FPS performance mode. Because Leonida's dense NPC AI, physics, and traffic simulations push console CPUs hard, the <strong>PS5 Pro ($899.99 MSRP)</strong> focuses its extra power on visual fidelity instead: cleaner upscaling via Sony's PlayStation Spectral Super Resolution (PSSR), steadier frame-pacing in crowded areas, and enhanced ray-traced reflections and shadows.</p>
+
+      <h2>2. Watch the Action &amp; Follow Along</h2>
+      <p>Want to see how the game looks, plays, and runs on PlayStation 5 before you buy—or catch up on moments you missed? Check out the curated <a href="https://youtube.com/playlist?list=PLGp2I2K1rFCc&si=lC9RnkJ9w7B4QpEe" target="_blank" rel="noopener noreferrer">GTA VI PS5 YouTube Playlist</a> for trailers, gameplay coverage, and highlights.</p>
+
+      <div class="article-callout">
+        <strong>The CyberSecurity Joe Rule on Blockbuster Launches:</strong><br>
+        Whenever a game triggers worldwide demand and console shortages, scammers show up faster than the day-one patch. If an offer promises "free early PC access," "discounted PS5 Pro stock," or "modded GTA 6 accounts," treat it as a trap.
+      </div>
+
+      <h2>3. Four Ways to Protect Yourself During the GTA VI Rush</h2>
+      <ol>
+        <li><strong>Ignore "GTA 6 PC Beta" and Free Key Links:</strong> Because no PC version exists yet, every website, Discord DM, or YouTube comment claiming to offer a PC beta installer or cracked download is delivering malware or credential stealers.</li>
+        <li><strong>Beware of PS5 Pro Reseller Scams:</strong> High launch demand has pushed secondhand PS5 Pro prices above $1,300–$1,400 on reseller sites. Never pay via Zelle, Venmo, crypto, or wire transfer to strangers—stick to verified retailers or platforms with buyer protection.</li>
+        <li><strong>Lock Down Your PlayStation Network (PSN) Account:</strong> A library with an $80–$100 flagship game is a prime target for account takeover. Enable <strong>passkeys</strong> or app-based two-factor authentication (2FA) on your PSN account, and use a unique password you do not reuse anywhere else.</li>
+        <li><strong>Stick to Official Storefronts for Add-Ons:</strong> Only redeem codes or purchase editions directly through the PlayStation Store or authorized retail partners—never enter your PSN login on third-party "reward" or "companion" sites.</li>
+      </ol>
+
+      <div class="article-summary-box">
+        <h3>Key Takeaways</h3>
+        <ul>
+          <li><em>Grand Theft Auto VI</em> launched on PS5 on November 19, 2026, featuring a ~212 GB install, a 30 FPS target (with PSSR and ray-tracing upgrades on PS5 Pro), and a single-player focus ahead of multiplayer in 2027.</li>
+          <li>You can follow our curated gameplay and coverage in the <a href="https://youtube.com/playlist?list=PLGp2I2K1rFCc&si=lC9RnkJ9w7B4QpEe" target="_blank" rel="noopener noreferrer">GTA VI YouTube playlist</a>.</li>
+          <li>Protect yourself by enabling PSN passkeys/2FA, avoiding fake "PC beta" downloads, and buying hardware only through trusted channels.</li>
+        </ul>
+      </div>
+    `
+  },
+  {
     title: "What Is ARTEX AI—and Why Can an Automated Agent Compromise a Network in 19 Minutes?",
     slug: "artex-ai-autonomous-pentesting-defense-guide-2026",
     author: {
