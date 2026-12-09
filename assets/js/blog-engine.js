@@ -283,9 +283,9 @@ function createComingSoonArticleCardElement(activeCategory) {
 
   card.innerHTML = `
     <div>
-      <div class="card-media" style="background: radial-gradient(circle at 50% 50%, rgba(14, 165, 233, 0.18) 0%, #080d19 80%); display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 195px; padding: 1.8rem; border-bottom: 1px solid var(--color-border-subtle); position: relative;">
-        <img src="assets/images/logo.png" alt="CyberSecurity Joe Logo" style="max-width: 220px; width: 100%; height: auto; filter: drop-shadow(0 10px 25px rgba(14, 165, 233, 0.45));">
-        <span class="badge badge-blue" style="position: absolute; bottom: 12px; font-size: 0.72rem; letter-spacing: 0.5px;">⚡ CSJOE EDITORIAL DESK</span>
+      <div class="card-media" style="background: radial-gradient(circle at 50% 50%, rgba(14, 165, 233, 0.18) 0%, #080d19 80%); display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 130px; padding: 1.2rem 1.2rem 2.5rem; border-bottom: 1px solid var(--color-border-subtle); position: relative;">
+        <img src="assets/images/logo.png" alt="CyberSecurity Joe Logo" style="max-width: 110px; max-height: 80px; width: auto; height: auto; object-fit: contain; filter: drop-shadow(0 8px 18px rgba(14, 165, 233, 0.4));">
+        <span class="badge badge-blue" style="position: absolute; bottom: 10px; font-size: 0.72rem; letter-spacing: 0.5px;">⚡ CSJOE EDITORIAL DESK</span>
       </div>
       
       <div style="padding: 1.5rem 1.5rem 0.5rem; text-align: center;">
