@@ -54,7 +54,7 @@
   /* Layout Dimensions */
   --container-max: 1240px;
   --container-narrow: 840px;
-  --header-height: 164px;
+  --header-height: 128px;
   
   /* Border Radii */
   --radius-sm: 6px;
@@ -447,7 +447,7 @@ p.lead {
 }
 
 .brand-logo img {
-  height: 144px;
+  height: 108px;
   width: auto;
   max-width: none;
   object-fit: contain;
