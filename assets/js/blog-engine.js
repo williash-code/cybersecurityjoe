@@ -283,8 +283,8 @@ function createComingSoonArticleCardElement(activeCategory) {
 
   card.innerHTML = `
     <div>
-      <div class="card-media" style="background: radial-gradient(circle at 50% 50%, rgba(14, 165, 233, 0.18) 0%, #080d19 80%); display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 130px; padding: 1.2rem 1.2rem 2.5rem; border-bottom: 1px solid var(--color-border-subtle); position: relative;">
-        <img src="assets/images/logo.png" alt="CyberSecurity Joe Logo" style="max-width: 110px; max-height: 80px; width: auto; height: auto; object-fit: contain; filter: drop-shadow(0 8px 18px rgba(14, 165, 233, 0.4));">
+      <div class="card-media" style="aspect-ratio: auto; height: 180px; min-height: 180px; background: radial-gradient(circle at 50% 50%, rgba(14, 165, 233, 0.18) 0%, #080d19 80%); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 1.2rem 1.2rem 2.5rem; border-bottom: 1px solid var(--color-border-subtle); position: relative;">
+        <img src="assets/images/logo.png" alt="CyberSecurity Joe Logo" style="max-width: 160px; max-height: 95px; width: auto; height: auto; object-fit: contain; filter: drop-shadow(0 8px 18px rgba(14, 165, 233, 0.4));">
         <span class="badge badge-blue" style="position: absolute; bottom: 10px; font-size: 0.72rem; letter-spacing: 0.5px;">⚡ CSJOE EDITORIAL DESK</span>
       </div>
       
