@@ -9,6 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initUniversalSearch();
   initNewsletterForm();
   highlightActiveNavLink();
+  initHomeFeaturedArticles();
 });
 
 /**
@@ -247,6 +248,47 @@ function highlightActiveNavLink() {
       link.classList.add('active');
     }
   });
+}
+
+/**
+ * 6. Render Latest Trending Stories on Homepage
+ */
+function initHomeFeaturedArticles() {
+  const container = document.getElementById('home-featured-articles');
+  if (!container || typeof CS_BLOG_DATA === 'undefined' || !CS_BLOG_DATA.length) return;
+
+  const badgeClassFor = (category) => {
+    const lower = (category || '').toLowerCase();
+    if (lower.includes('history')) return 'badge-amber';
+    if (lower.includes('ai')) return 'badge-blue';
+    return 'badge-emerald';
+  };
+
+  container.innerHTML = CS_BLOG_DATA.slice(0, 3).map(post => {
+    const category = (post.categories && post.categories[0]) || 'Security';
+    const authorName = (post.author && post.author.name) || 'CyberSecurity Joe';
+    const url = `article.html?slug=${encodeURIComponent(post.slug)}`;
+    return `
+      <article class="card">
+        <div class="card-media">
+          <img src="${escapeHtml(post.featuredImage)}" alt="${escapeHtml(post.title)}" loading="lazy">
+        </div>
+        <div class="card-meta">
+          <span class="badge ${badgeClassFor(category)}">${escapeHtml(category)}</span>
+          <span>•</span>
+          <span>${escapeHtml(post.readTime || '5 min read')}</span>
+        </div>
+        <h3 class="card-title">
+          <a href="${url}">${escapeHtml(post.title)}</a>
+        </h3>
+        <p class="card-excerpt">${escapeHtml(post.excerpt)}</p>
+        <div class="card-footer">
+          <span style="font-size: 0.85rem; color: var(--color-text-dim);">By ${escapeHtml(authorName)}</span>
+          <a href="${url}" class="btn btn-secondary btn-sm">Read Story →</a>
+        </div>
+      </article>
+    `;
+  }).join('');
 }
 
 /**
