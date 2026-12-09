@@ -186,6 +186,10 @@ function initBlogArchive() {
       container.appendChild(createBlogCardElement(post));
     });
 
+    if (!searchTerm) {
+      container.appendChild(createComingSoonArticleCardElement(activeCategory));
+    }
+
     if (loadMoreWrap) {
       loadMoreWrap.style.display = filtered.length > visibleCount ? 'block' : 'none';
     }
