@@ -261,6 +261,8 @@ function createComingSoonArticleCardElement(activeCategory) {
   const card = document.createElement('article');
   card.className = 'card animate-fade-in coming-soon-card';
   card.style.cssText = `
+    grid-column: 1 / -1;
+    width: 100%;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -286,8 +288,8 @@ function createComingSoonArticleCardElement(activeCategory) {
         <span class="badge badge-blue" style="position: absolute; bottom: 12px; font-size: 0.72rem; letter-spacing: 0.5px;">⚡ CSJOE EDITORIAL DESK</span>
       </div>
       
-      <div style="padding: 1.5rem 1.5rem 0.5rem;">
-        <div class="card-meta">
+      <div style="padding: 1.5rem 1.5rem 0.5rem; text-align: center;">
+        <div class="card-meta" style="justify-content: center;">
           <span class="badge badge-amber">⚡ In Production</span>
           <span>•</span>
           <span style="font-family: var(--font-mono); color: var(--color-primary-light);">Weekly Essays</span>
@@ -297,11 +299,11 @@ function createComingSoonArticleCardElement(activeCategory) {
           More Articles Coming Soon
         </h3>
         
-        <p class="card-excerpt" style="color: var(--color-text-muted); line-height: 1.55; margin-bottom: 1.2rem;">
+        <p class="card-excerpt" style="color: var(--color-text-muted); line-height: 1.55; margin: 0 auto 1.2rem; max-width: 680px;">
           Shane, known as CyberSecurity Joe, publishes weekly zero-jargon analyses, cyber history documentaries, and threat breakdowns for everyday people.
         </p>
 
-        <div style="margin-bottom: 1.2rem; display: flex; flex-wrap: wrap; gap: 0.4rem;">
+        <div style="margin-bottom: 1.2rem; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem;">
           <span style="font-size: 0.75rem; background: var(--color-surface-elevated); color: var(--color-text-muted); padding: 0.25rem 0.65rem; border-radius: var(--radius-sm); border: 1px solid var(--color-border-subtle);">✓ Smart Home Threat Matrix</span>
           <span style="font-size: 0.75rem; background: var(--color-surface-elevated); color: var(--color-text-muted); padding: 0.25rem 0.65rem; border-radius: var(--radius-sm); border: 1px solid var(--color-border-subtle);">✓ AI Voice Fraud Case Studies</span>
           <span style="font-size: 0.75rem; background: var(--color-surface-elevated); color: var(--color-text-muted); padding: 0.25rem 0.65rem; border-radius: var(--radius-sm); border: 1px solid var(--color-border-subtle);">✓ Declassified Cyber History</span>
