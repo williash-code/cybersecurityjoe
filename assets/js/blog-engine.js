@@ -139,9 +139,13 @@ function initBlogArchive() {
   const container = document.getElementById('blog-archive-root');
   const searchInput = document.getElementById('blog-search-input');
   const filterBtns = document.querySelectorAll('.filter-btn');
+  const loadMoreWrap = document.getElementById('blog-load-more-wrap');
+  const loadMoreBtn = document.getElementById('load-more-articles-btn');
 
+  const PAGE_SIZE = 6;
   let activeCategory = 'All';
   let searchTerm = '';
+  let visibleCount = PAGE_SIZE;
 
   function render() {
     container.innerHTML = '';
@@ -156,6 +160,7 @@ function initBlogArchive() {
     });
 
     if (filtered.length === 0) {
+      if (loadMoreWrap) loadMoreWrap.style.display = 'none';
       container.innerHTML = `
         <div style="grid-column: 1 / -1; padding: 3rem; text-align: center; color: var(--color-text-dim);">
           <p style="font-size: 1.2rem;">No articles match your search criteria.</p>
@@ -167,6 +172,7 @@ function initBlogArchive() {
         resetBtn.addEventListener('click', () => {
           activeCategory = 'All';
           searchTerm = '';
+          visibleCount = PAGE_SIZE;
           if (searchInput) searchInput.value = '';
           filterBtns.forEach(b => b.classList.toggle('active', b.dataset.category === 'All'));
           render();
@@ -175,13 +181,21 @@ function initBlogArchive() {
       return;
     }
 
-    filtered.forEach(post => {
+    const visiblePosts = filtered.slice(0, visibleCount);
+    visiblePosts.forEach(post => {
       container.appendChild(createBlogCardElement(post));
     });
 
-    if (!searchTerm) {
-      container.appendChild(createComingSoonArticleCardElement(activeCategory));
+    if (loadMoreWrap) {
+      loadMoreWrap.style.display = filtered.length > visibleCount ? 'block' : 'none';
     }
+  }
+
+  if (loadMoreBtn) {
+    loadMoreBtn.addEventListener('click', () => {
+      visibleCount += PAGE_SIZE;
+      render();
+    });
   }
 
   // Category filter clicks
@@ -190,6 +204,7 @@ function initBlogArchive() {
       filterBtns.forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
       activeCategory = btn.dataset.category;
+      visibleCount = PAGE_SIZE;
       render();
     });
   });
@@ -198,6 +213,7 @@ function initBlogArchive() {
   if (searchInput) {
     searchInput.addEventListener('input', (e) => {
       searchTerm = e.target.value.trim().toLowerCase();
+      visibleCount = PAGE_SIZE;
       render();
     });
   }
