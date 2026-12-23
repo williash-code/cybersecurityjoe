@@ -392,7 +392,7 @@ const CS_BLOG_DATA = [
     isoDate: "2026-12-09",
     readTime: "6 min read",
     isFeatured: true,
-    categories: ["Everyday Defense", "How-To"],
+    categories: ["Gaming"],
     tags: ["GTA VI", "PS5", "PS5 Pro", "Gaming Security", "Scam Prevention"],
     featuredImage: "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&w=1200&q=80",
     excerpt: "Grand Theft Auto VI launched on PlayStation 5 on November 19, 2026—bringing a massive 212 GB install, a 30 FPS console target, and a wave of scalper and phishing scams. Here is what PS5 players need to know.",
