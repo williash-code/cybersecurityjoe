@@ -5,6 +5,56 @@
 
 const CS_BLOG_DATA = [
   {
+    title: "Patching Is No Longer a Weekend Chore: What the 'NemesIIS' Ransomware Rush Teaches Us",
+    slug: "nemesiis-ransomware-patching-lessons-2026",
+    author: {
+      name: "CyberSecurity Joe",
+      role: "Information Systems Security Manager (ISSM)",
+      avatar: "assets/images/logo.png"
+    },
+    publishDate: "December 23, 2026",
+    isoDate: "2026-12-23",
+    readTime: "5 min read",
+    isFeatured: true,
+    categories: ["Everyday Defense", "How-To"],
+    tags: ["Ransomware", "Zero-Day", "Patching", "Microsoft", "Backup Strategy"],
+    featuredImage: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80",
+    excerpt: "Within hours of the 'NemesIIS' Microsoft web server flaw going public, ransomware gangs were locking down unpatched systems. Here is why 'I'll update it later' no longer works—for businesses or home users.",
+    seoTitle: "Patching Is No Longer a Weekend Chore: NemesIIS Lessons | CyberSecurityJoe",
+    metaDescription: "Learn how ransomware gangs exploited the NemesIIS Microsoft IIS/.NET flaw (CVE-2026-142748) within hours, and the 4 simple habits that keep you protected.",
+    fullArticle: `
+      <p class="lead">For years, getting a software update notification felt like a polite suggestion. You clicked "Remind Me Tomorrow," finished your week, and maybe restarted your computer on Sunday. In December 2026, a critical Microsoft web server vulnerability nicknamed <strong>NemesIIS</strong> (<code>CVE-2026-142748</code>) proved why that habit is officially over: ransomware gangs began exploiting it within <em>hours</em> of disclosure to lock down unpatched servers.</p>
+
+      <h2>What Actually Happened (Without the Jargon)</h2>
+      <p>Think of a web server like a storefront's front desk. The NemesIIS flaw in Microsoft IIS and ASP.NET acted like a hidden side door that let attackers walk straight behind the counter without a badge or password. Once inside, gangs deployed ransomware—including a strain called <code>.sorry</code>—to scramble company files and demand payment.</p>
+
+      <h2>Why This Matters Even If You Don't Run a Server</h2>
+      <p>Most of us don't manage a corporate Exchange or web server, so it is easy to tune out CVEs and patch alerts. The problem is that the exact same <em>speed</em> applies to everyday gear—your home Wi-Fi router, your phone, your laptop, and your small business software. When a flaw becomes public, attackers don't wait until the end of the month to test it.</p>
+
+      <div class="article-callout">
+        <strong>The CyberSecurity Joe Golden Rule:</strong><br>
+        Good backups turn a devastating ransomware attack into an annoying afternoon. Good patching stops it from happening in the first place.
+      </div>
+
+      <h2>4 Simple Habits That Keep You Ahead of Ransomware</h2>
+      <ol>
+        <li><strong>Stop clicking "Remind Me Tomorrow":</strong> Turn on automatic security updates for your phone, computer, web browser, and home router.</li>
+        <li><strong>Keep an offline backup:</strong> Ransomware only has leverage when it holds your only copy of your files. Keep important photos and documents backed up on an external drive you unplug when you're done (or a cloud backup with version history).</li>
+        <li><strong>Replace outdated hardware:</strong> If your home router or old laptop no longer receives security updates from the manufacturer, it is permanently unlocked.</li>
+        <li><strong>For IT teams—patch <em>and</em> rotate keys:</strong> When a critical server flaw hits, installing the update is step one. As Unit 42 noted with NemesIIS, rotating exposed secrets (like ASP.NET <code>machineKey</code> values) ensures an attacker who already slipped in can't walk back through the door.</li>
+      </ol>
+
+      <div class="article-summary-box">
+        <h3>Key Takeaways</h3>
+        <ul>
+          <li>Attackers exploited the NemesIIS Microsoft IIS/.NET flaw (<code>CVE-2026-142748</code>) within hours to deploy ransomware.</li>
+          <li>Delaying software updates gives criminals a wide-open window on both business servers and everyday devices.</li>
+          <li>Automatic updates, offline backups, and rotating compromised keys after a patch remain the strongest non-AI defenses against ransomware.</li>
+        </ul>
+      </div>
+    `
+  },
+  {
     title: "When Hackers Use AI Assistants: What 'Agentic' Attacks Mean for Everyday Users",
     slug: "when-hackers-use-ai-assistants-agentic-attacks",
     author: {
