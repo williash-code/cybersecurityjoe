@@ -17,7 +17,7 @@ services:
     volumes:
       - web-content:/site
     command: >
-      sh -c "apk add --no-cache git && rm -rf /site/* && git clone https://github.com/williash-code/cybersecurityjoe.git /tmp/repo && cp -r /tmp/repo/* /site/ && chown -R 33:33 /site && echo 'CyberSecurityJoe site files deployed successfully!'"
+      sh -c "apk add --no-cache git && rm -rf /tmp/repo && git clone https://github.com/williash-code/cybersecurityjoe.git /tmp/repo && rm -rf /site/* && cp -r /tmp/repo/* /site/ && chown -R 33:33 /site && echo 'CyberSecurityJoe site files deployed successfully!'"
 
   caddy:
     image: caddy:alpine
