@@ -5,6 +5,113 @@
 
 const CS_BLOG_DATA = [
   {
+    title: "PlayStation Portal in Late 2026: What Changed, What the 128GB Model Means, and Is It Worth It?",
+    slug: "playstation-portal-2026-cloud-streaming-128gb-guide",
+    author: {
+      name: "CyberSecurity Joe",
+      role: "Information Systems Security Manager (ISSM)",
+      avatar: "assets/images/logo.png"
+    },
+    publishDate: "December 23, 2026",
+    isoDate: "2026-12-23",
+    readTime: "5 min read",
+    isFeatured: false,
+    categories: ["Gaming", "How-To"],
+    tags: ["PlayStation Portal", "PS5", "Cloud Streaming", "Sony", "Handheld Gaming"],
+    featuredImage: "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&w=1200&q=80",
+    excerpt: "Sony still hasn't released a native PS5 handheld—but the PlayStation Portal has quietly evolved with cloud streaming and a surprise 128GB hardware revision. Here is what everyday gamers need to know.",
+    seoTitle: "PlayStation Portal in Late 2026: Cloud Streaming & 128GB Model | CyberSecurityJoe",
+    metaDescription: "A plain-English breakdown of the PlayStation Portal in late 2026, including cloud streaming updates, the regional 128GB hardware revision, and practical buying and security tips.",
+    fullArticle: `
+      <p class="lead">When people search for a "PS5 Portable," they are usually looking for one device. In late 2026, Sony's actual lineup is much simpler—and slightly more interesting—than the headlines suggest. There is still no native, standalone PS5 handheld on store shelves. Instead, Sony has been quietly upgrading the <strong>PlayStation Portal</strong>.</p>
+
+      <h2>From Wi-Fi Accessory to Cloud Companion</h2>
+      <p>When the PlayStation Portal first launched, its biggest limitation was simple: it behaved like a wireless screen for a PS5 sitting in your living room. If your console was turned off or your home upload speed struggled, you were out of luck.</p>
+      <p>Since then, Sony has expanded the Portal with <strong>cloud streaming</strong> for supported titles. Think of it like upgrading a TV that only played DVDs from your bedroom shelf into one that can also stream movies directly over the internet. You still need a solid Wi-Fi connection, and it still does not install full PS5 games locally like a Steam Deck—but it is no longer strictly chained to your home console.</p>
+
+      <h2>The Mystery 128GB Storage Revision</h2>
+      <p>In late 2026, a stealth hardware revision of the PlayStation Portal surfaced in select regions including Japan and Korea, jumping from roughly 6GB of internal storage to <strong>128GB</strong>. Sony hasn't marketed a sweeping new offline mode for that extra space yet, which has naturally sparked community theories about better local caching, expanded system updates, or future classic game support. Meanwhile, supply-chain rumors continue to suggest Sony has evaluated an <strong>OLED screen</strong> refresh for the Portal line.</p>
+
+      <div class="article-callout">
+        <strong>The CyberSecurity Joe Gaming Rule:</strong><br>
+        Never buy a handheld for what rumors promise it <em>might</em> do next year. Buy it for what it reliably does on your Wi-Fi today.
+      </div>
+
+      <h2>4 Practical Tips Before You Buy or Travel With a Portal</h2>
+      <ol>
+        <li><strong>Test your Wi-Fi first:</strong> Use the free PlayStation Remote Play app on your phone or tablet in the exact rooms (or hotel networks) where you plan to play.</li>
+        <li><strong>Use a strong password and 2FA on your PSN account:</strong> Cloud streaming ties your entire digital library to your PlayStation Network login, making two-factor authentication essential.</li>
+        <li><strong>Skip sketchy public Wi-Fi for logins:</strong> If you travel with a Portal, stick to trusted networks or a mobile hotspot—and avoid entering account credentials on open airport or café networks.</li>
+        <li><strong>Wait for official word on the 128GB model:</strong> If you already own a Portal, there is no confirmed killer feature requiring an upgrade yet; treat regional hardware revisions as a bonus to watch, not an emergency buy.</li>
+      </ol>
+
+      <div class="article-summary-box">
+        <h3>Key Takeaways</h3>
+        <ul>
+          <li>Sony's current official portable hardware is still the <strong>PlayStation Portal</strong>, now strengthened by cloud streaming for supported games.</li>
+          <li>A stealth <strong>128GB internal storage revision</strong> appeared in select regions like Japan and Korea, alongside persistent OLED refresh rumors.</li>
+          <li>Until Sony confirms new local-play features, judge the Portal as a Wi-Fi streaming companion—and lock down your PSN account with 2FA.</li>
+        </ul>
+      </div>
+    `
+  },
+  {
+    title: "Project Canis Explained: What We Actually Know About Sony's Rumored Native PlayStation Handheld",
+    slug: "project-canis-sony-next-gen-handheld-rumors-2026",
+    author: {
+      name: "CyberSecurity Joe",
+      role: "Information Systems Security Manager (ISSM)",
+      avatar: "assets/images/logo.png"
+    },
+    publishDate: "December 23, 2026",
+    isoDate: "2026-12-23",
+    readTime: "5 min read",
+    isFeatured: false,
+    categories: ["Gaming", "Everyday Defense"],
+    tags: ["Project Canis", "PS6", "AMD RDNA 5", "Sony", "Handheld Gaming"],
+    featuredImage: "https://images.unsplash.com/photo-1592155931584-901ac1576e5e?auto=format&fit=crop&w=1200&q=80",
+    excerpt: "Leaks point to \"Project Canis,\" a true standalone PlayStation handheld built for the PS6 era. Here is the plain-English breakdown of the rumored specs, timeline, and how to separate real leaks from hype.",
+    seoTitle: "Project Canis Explained: Sony's Rumored Next-Gen Handheld | CyberSecurityJoe",
+    metaDescription: "What we actually know about Sony's rumored Project Canis standalone PlayStation handheld—leaked AMD Zen 6 and RDNA 5 specs, late 2027–2028 window, and how to avoid fake pre-order scams.",
+    fullArticle: `
+      <p class="lead">If you have seen wild mockups online claiming a "PS5 Pocket" is dropping next month, take a deep breath. Sony has <strong>not</strong> officially announced a standalone native PS5 handheld. What industry insiders are actually tracking is something bigger—and a bit further away: a next-generation portable console widely referred to by the codename <strong>Project Canis</strong>.</p>
+
+      <h2>What Is Project Canis (and How Is It Different from the Portal)?</h2>
+      <p>According to reports from outlets like <em>Bloomberg</em> and <em>Digital Foundry</em>, along with hardware leakers such as KeplerL2 and Moore's Law is Dead, Project Canis is envisioned as a <strong>native, standalone gaming handheld</strong>. Unlike the PlayStation Portal—which streams video over Wi-Fi—Canis is rumored to run games directly on its own chip, competing in the same lane as the Steam Deck and ASUS ROG Ally.</p>
+      <p>Instead of arriving as a mid-cycle PS5 spin-off, leaks point to a <strong>late 2027 to 2028</strong> launch window alongside Sony's broader PlayStation 6 ecosystem.</p>
+
+      <h2>The Rumored Hardware (Translated into Plain English)</h2>
+      <ul>
+        <li><strong>Custom AMD Chip (Zen 6 + RDNA 5):</strong> Built to sip power at roughly 15W–25W so the battery doesn't drain in 45 minutes while still handling modern games.</li>
+        <li><strong>24GB of LPDDR5X Memory:</strong> Extra shared memory gives developers room for detailed textures without constant stuttering.</li>
+        <li><strong>PSSR AI Upscaling &amp; TV Docking:</strong> Rather than forcing a tiny battery to render massive native 4K frames, the chip is rumored to use Sony's AI upscaling (PlayStation Spectral Super Resolution) to keep games sharp—and potentially dock to a TV over USB-C.</li>
+        <li><strong>All-Digital Ecosystem:</strong> Sony's announced plan to phase out physical disc production for new PlayStation games heading into 2028 lines up naturally with a digital-first portable library.</li>
+      </ul>
+
+      <div class="article-callout">
+        <strong>The CyberSecurity Joe Reality Check:</strong><br>
+        Codename leaks tell you what engineers are <em>testing</em>, not what is guaranteed to ship. Until Sony puts a device on stage with a price tag, treat every spec sheet as an educated draft.
+      </div>
+
+      <h2>4 Smart Moves While You Wait for Official News</h2>
+      <ol>
+        <li><strong>Ignore "pre-order" links and fake invites:</strong> Big console rumors always attract scam sites promising early access or paid beta slots for hardware that hasn't even been announced.</li>
+        <li><strong>Keep an eye on your digital library security:</strong> As PlayStation moves toward an all-digital future by 2028, your PSN account <em>is</em> your game collection—enable passkeys or 2FA now.</li>
+        <li><strong>Budget for the long timeline:</strong> With leaks pointing to late 2027 or 2028, there is no rush to hold back on enjoying games today.</li>
+        <li><strong>Follow primary announcements:</strong> Stick to official PlayStation Blog posts and reputable hardware outlets rather than clickbait social media renders.</li>
+      </ol>
+
+      <div class="article-summary-box">
+        <h3>Key Takeaways</h3>
+        <ul>
+          <li><strong>Project Canis</strong> is a rumored <strong>native, standalone</strong> PlayStation handheld tied to the PlayStation 6 timeline (<strong>late 2027–2028</strong>), not an announced PS5 product.</li>
+          <li>Leaks point to custom AMD <strong>Zen 6 / RDNA 5</strong> silicon, <strong>24GB LPDDR5X RAM</strong>, <strong>PSSR</strong> AI upscaling, and possible <strong>USB-C TV docking</strong>.</li>
+          <li>Ignore fake pre-order scams and protect your PlayStation Network account now as Sony moves toward an all-digital future.</li>
+        </ul>
+      </div>
+    `
+  },
+  {
     title: "The Small Door That Opened the Whole Building: Lessons from the W3C Breach",
     slug: "w3c-breach-small-door-lessons-2026",
     author: {
