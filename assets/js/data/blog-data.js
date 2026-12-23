@@ -5,6 +5,127 @@
 
 const CS_BLOG_DATA = [
   {
+    title: "When a Prompt Is the Malware: Leaked AI Chat Titles, Proxy Flaws, and How to Lock Down Your AI Tools",
+    slug: "ai-prompt-malware-chat-leaks-encrypted-inference-guide-2026",
+    author: {
+      name: "CyberSecurity Joe",
+      role: "Information Systems Security Manager (ISSM)",
+      avatar: "assets/images/logo.png"
+    },
+    publishDate: "December 23, 2026",
+    isoDate: "2026-12-23",
+    readTime: "7 min read",
+    isFeatured: true,
+    categories: ["AI Safety", "Everyday Defense"],
+    tags: ["Prompt Security", "AI Privacy", "ClickFix", "Encrypted Inference", "API Keys"],
+    featuredImage: "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=1200&q=80",
+    excerpt: "From a Gemini bug that streamed live chat titles to ClickFix attacks using plain-English prompts as malware, this week's AI security news proves the weakest link is the plumbing around the model. Here is how encrypted inference and credential proxies fight back.",
+    seoTitle: "When a Prompt Is the Malware: AI Privacy & Proxy Security | CyberSecurityJoe",
+    metaDescription: "Learn how ClickFix turns prompts into malware, what the Gemini chat title leak and LiteLLM CVSS 9.9 flaw teach us, and how encrypted inference and credential proxies protect you.",
+    fullArticle: `
+      <p class="lead">If you want to understand where AI security is heading in late 2026, look at two stories from this week's newsletters: an attacker who used a plain-English <code>prompt.md</code> file to steal browser cookies, and a bug that streamed people's private AI chat titles to anyone listening. Neither required breaking an AI model's math—they targeted the everyday plumbing wrapped around it.</p>
+
+      <p>The reassuring news is that defenders are building better plumbing just as quickly. Let us unpack what happened and four simple habits that keep your prompts, API keys, and browser sessions out of reach.</p>
+
+      <h2>1. Three Wake-Up Calls from This Week's AI Security Beat</h2>
+      <ul>
+        <li><strong>When the Payload Is a Prompt:</strong> Security researchers documented a December 8 <em>ClickFix</em> campaign that did not drop a traditional virus. Instead, a PowerShell script fetched a legitimate coding agent (<code>opencode.exe</code>), handed it an attacker-written <code>prompt.md</code> instruction file with permissive settings, and let the AI agent itself copy Chrome and Edge cookie databases into a ZIP file for upload.</li>
+        <li><strong>Leaked Gemini Chat Titles:</strong> Researcher Paul Koeck disclosed a flaw in Google Gemini's <em>Punctual</em> watch service where per-user notifications were mistakenly marked public. Without an account, cookies, or OAuth token, a subscriber could see live chat titles, conversation IDs, and pseudonymous user IDs—even while tasks were still running. Google fixed the issue on November 19, but it is a sharp reminder never to put passwords or sensitive names in a chat title or prompt.</li>
+        <li><strong>AI Proxies &amp; Cloud GPUs Under Fire:</strong> Maintainers of <em>LiteLLM</em> disclosed five critical advisories (up to CVSS 9.9) that could allow admin takeover and API key theft on exposed AI proxies. Meanwhile, Matt Godbolt's <em>Compiler Explorer</em> postmortem revealed how an automated, likely AI-aided attacker used kernel bugs to steal secrets and spin up a \$700 AWS GPU node to run DeepSeek through a tunnel.</li>
+      </ul>
+
+      <h2>2. Better Plumbing: Encrypted Inference and Secret-Free Proxies</h2>
+      <p>Just as important as the bugs are the new architectural defenses that landed this week:</p>
+      <ul>
+        <li><strong>Encrypted Inference on Isolated Hardware:</strong> OpenRouter launched <em>Encrypted Inference</em> (<code>:tee</code>), routing requests to Trusted Execution Environments (TEEs) so even the AI provider cannot read the prompts being processed.</li>
+        <li><strong>Credential-Injecting Agent Proxies:</strong> Anthropic released a self-hosted <em>Agent Proxy</em> for Claude Code that keeps API keys and internal tokens completely out of the agent's hands, injecting credentials only into pre-approved network requests.</li>
+      </ul>
+
+      <div class="article-callout">
+        <strong>The CyberSecurity Joe Rule on AI Plumbing:</strong><br>
+        Treat an AI agent's instruction file (<code>prompt.md</code>) and its proxy gateway with the same caution as an executable program. Never paste secrets into prompts, and never leave an AI proxy dashboard open to the internet.
+      </div>
+
+      <h2>4 Practical Habits You Can Apply Today</h2>
+      <ol>
+        <li><strong>Keep Sensitive Details Out of Chat Titles and Prompts:</strong> Never type account numbers, passwords, client names, or private medical details into casual AI chats—even metadata like chat titles can leak if a service misconfigures permissions.</li>
+        <li><strong>Never Run Copy-Pasted "ClickFix" Commands:</strong> If a website, CAPTCHA, or error popup asks you to open PowerShell or Terminal and paste a command to "verify" or "fix" something, close the tab immediately.</li>
+        <li><strong>Keep Human Approval On for Agent Shell &amp; File Tools:</strong> Do not run coding or desktop agents in auto-approve mode on a machine holding your personal browser cookies, saved passwords, or SSH keys.</li>
+        <li><strong>Lock Down Self-Hosted AI Proxies and Billing Caps:</strong> If you run LiteLLM, OpenRouter, or cloud GPU accounts, patch immediately, require strong authentication, and set hard monthly spend alerts so a hijacked key cannot rack up a surprise GPU bill.</li>
+      </ol>
+
+      <div class="article-summary-box">
+        <h3>Key Takeaways</h3>
+        <ul>
+          <li>Attackers are now weaponizing plain-English prompt files via ClickFix to make legitimate AI agents steal browser cookies and session data.</li>
+          <li>Metadata leaks (like Gemini's fixed Punctual chat-title bug) and exposed AI proxies (like LiteLLM) show why permissions and patching around AI tools matter as much as the models themselves.</li>
+          <li>Hardware-isolated encrypted inference, secret-free agent proxies, and strict approval prompts keep your data and API keys safe.</li>
+        </ul>
+      </div>
+    `
+  },
+  {
+    title: "Local AI, Rogue Agents, and the TRACE Act: Why Open-Weight AI Is at a Turning Point",
+    slug: "open-weight-ai-trace-act-agent-constitutions-2026",
+    author: {
+      name: "CyberSecurity Joe",
+      role: "Information Systems Security Manager (ISSM)",
+      avatar: "assets/images/logo.png"
+    },
+    publishDate: "December 23, 2026",
+    isoDate: "2026-12-23",
+    readTime: "6 min read",
+    isFeatured: true,
+    categories: ["AI Safety", "Everyday Defense"],
+    tags: ["Open-Weight AI", "TRACE Act", "Local Models", "Agent Safety", "Claude Constitution"],
+    featuredImage: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80",
+    excerpt: "As powerful 30B open-weight models fit on a single consumer GPU, Congress's proposed TRACE Act has sparked a fierce debate—while new research on multi-agent constitutions and oversized AI pull requests shows what real AI governance looks like.",
+    seoTitle: "Open-Weight AI, the TRACE Act & Agent Constitutions Explained | CyberSecurityJoe",
+    metaDescription: "Explore the debate over Congress's TRACE Act, why local open-weight models like Muse Glimmer 1.5 and Mistral 5 matter for privacy, and how agent constitutions and code reviews keep AI safe.",
+    fullArticle: `
+      <p class="lead">This week's AI newsletters captured a fascinating tug-of-war. On one side, open-weight AI is getting smaller, faster, and private enough to run on a single home graphics card. On the other, lawmakers and safety teams are wrestling with how to stop rogue agents and cyberabuse without locking down legitimate research.</p>
+
+      <p>Whether you are a developer, a small-business owner, or someone who just wants AI that respects your privacy, here is what this turning point means for you.</p>
+
+      <h2>1. The TRACE Act Debate: Registration Gates vs. Real Security</h2>
+      <p>In <em>The Batch</em>, Andrew Ng highlighted a new bill introduced in Congress on December 9 called the <strong>TRACE Act</strong>, which would require platforms like GitHub and Hugging Face to collect user registrations before people can download leading open-weight AI models. Supporters frame it as a way to track potential cyberattacks.</p>
+
+      <p>Yet Ng, alongside Yann LeCun, Jeff Dean, and dozens of AI leaders, signed an open letter opposing the bill in its current form. Their point is straightforward: any half-competent cybercriminal can bypass a website signup gate, while mandatory registration adds friction for students, researchers, and small businesses trying to run private, auditable AI locally—much like requiring a government registration to read a programming textbook.</p>
+
+      <p>Meanwhile, local open-weight innovation is booming: Meta released <em>Muse Glimmer 1.5</em> (a 30-billion-parameter coding and agent model that runs on a single consumer GPU), Mistral and Nvidia previewed <em>Mistral 5 Nano</em> and <em>Flash</em>, and Nvidia unveiled <em>Cascade-3</em>—giving everyday users more ways to keep sensitive data on their own hardware instead of sending it to the cloud.</p>
+
+      <h2>2. Teaching Agents When to Say "No" to Other Agents</h2>
+      <p>As AI systems start working in teams—like Meta's new <em>Muse Network</em> where personal agents coordinate calendars and trips, or multi-agent coding tools—a new problem emerges: what happens when one compromised agent tries to pressure another into doing something harmful?</p>
+
+      <p>Anthropic addressed this directly in <strong>Claude's Constitution v2</strong>, adding explicit rules for multi-agent work: Claude is instructed to refuse to join illicit behavior initiated by other agents, report it to a human, and become <em>"safely passive"</em> if it suspects its chain of command has been compromised.</p>
+
+      <p>At the same time, a study of real-world software projects (<em>What Happens After an Agent Pull Request Merges</em>) found that AI-written pull requests required follow-up fixes nearly twice as often as human ones (<strong>13.7% vs. 7%</strong>), largely because agents tend to dump massive 500+ line changes at once. Automated CI checks helped catch defects, proving that guardrails and testing beat blind trust every time.</p>
+
+      <div class="article-callout">
+        <strong>The CyberSecurity Joe Rule on Open AI &amp; Agents:</strong><br>
+        Real AI safety does not come from gating who can download a model—it comes from running trusted code in sandboxes, keeping changes small enough to review, and ensuring every agent has a clear human kill-switch.
+      </div>
+
+      <h2>4 Practical Takeaways for Everyday Users &amp; Teams</h2>
+      <ol>
+        <li><strong>Consider Local Models for Sensitive Drafts:</strong> If you work with private family, legal, or business documents, running a reputable open-weight model locally keeps your data off external servers entirely.</li>
+        <li><strong>Keep AI Code Changes Small and Tested:</strong> If you use coding agents like Opus 5.6, Gemini Helium, or Codex, ask for small, focused edits and run automated tests before merging—giant 500-line AI rewrites hide bugs.</li>
+        <li><strong>Isolate Multi-Agent Workflows:</strong> When connecting agents to calendars, email, or repositories, give each agent only the minimum permissions it needs, never blanket admin access.</li>
+        <li><strong>Verify Sources Before Downloading Models:</strong> Stick to official publisher repositories and signed releases rather than random third-party mirrors.</li>
+      </ol>
+
+      <div class="article-summary-box">
+        <h3>Key Takeaways</h3>
+        <ul>
+          <li>The proposed TRACE Act would require user registration to download leading open-weight AI models, sparking pushback from researchers who warn it hurts legitimate builders without stopping attackers.</li>
+          <li>New 30B local models (like Muse Glimmer 1.5) and open-weight releases (Mistral 5, Cascade-3) make private, on-device AI more practical than ever.</li>
+          <li>Multi-agent safety rules (like Claude's Constitution v2) and disciplined testing—not oversized blind merges—are what keep autonomous workflows reliable.</li>
+        </ul>
+      </div>
+    `
+  },
+
+  {
     title: "GTA VI on PS5: Launch Details, Hardware Reality, and How to Stay Safe From Launch-Window Scams",
     slug: "gta-vi-ps5-release-guide-and-scam-protection-2026",
     author: {
