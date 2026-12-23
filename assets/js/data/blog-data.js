@@ -25,11 +25,6 @@ const CS_BLOG_DATA = [
     fullArticle: `
       <p class="lead">If you have ever heard someone say that artificial intelligence "thinks like a human," it is easy to picture a sci-fi brain sitting inside a server rack. The truth is both simpler and much more interesting. Engineers did not build a digital person—they borrowed a rough blueprint from biology and rebuilt it out of silicon, electricity, and math. Once you see the two systems side by side, the hype fades and the whole technology gets a lot easier to understand.</p>
 
-      <figure class="article-figure">
-        <img src="assets/images/HumanNervousSystem_AI_20261223.jpeg" alt="Side-by-side illustration comparing the Human Nervous System (Biological Brain &amp; Spinal Cord, Branching Peripheral Nerves, Bioelectric Synapses) with Artificial Intelligence (Silicon Processors &amp; NPU Core, Deep Neural Networks, Artificial Synaptic Weights)" />
-        <figcaption>A side-by-side look at how biological intelligence and artificial intelligence mirror each other in structure—and differ in substance.</figcaption>
-      </figure>
-
       <h2>1. Command Center: Brain &amp; Spinal Cord vs. Silicon Processors &amp; NPU Core</h2>
       <p>In the human body, the <strong>brain and spinal cord</strong> form the central command center. Together, they process memories, make split-second decisions, coordinate movement, and keep everything running quietly in the background—all while sipping roughly the same amount of energy as a dim 20-watt lightbulb.</p>
       <p>In an AI system, that central role belongs to <strong>silicon processors and Neural Processing Units (NPUs)</strong>. Instead of living tissue, these are densely packed chips built specifically to do one thing extraordinarily fast: multiply massive grids of numbers at the same time. They do not feel tired, bored, or distracted, and they can process far more raw data in a second than a person could read in a lifetime. The tradeoff? Data centers running large AI models require megawatts of electricity and heavy cooling to keep those chips from overheating.</p>
