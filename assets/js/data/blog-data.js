@@ -5,6 +5,68 @@
 
 const CS_BLOG_DATA = [
   {
+    title: "Tools, Not Teammates: Why Treating AI Like a Person Is a Security Risk",
+    slug: "ai-tools-not-people-security-risk",
+    author: {
+      name: "CyberSecurity Joe",
+      role: "Information Systems Security Manager (ISSM)",
+      avatar: "assets/images/logo.png"
+    },
+    publishDate: "December 23, 2026",
+    isoDate: "2026-12-23",
+    readTime: "6 min read",
+    isFeatured: false,
+    categories: ["AI Safety", "Everyday Defense"],
+    tags: ["AI Security", "Responsible AI", "Anthropomorphism", "Plain English", "Zero Trust", "Data Privacy"],
+    featuredImage: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80",
+    excerpt: "Modern AI talks smoothly enough to feel like a trusted coworker—but treating a statistical tool like a human being quietly opens the door to data leaks, blind spots, and accountability failures.",
+    seoTitle: "Tools, Not Teammates: Why Treating AI Like a Person Is a Security Risk | CyberSecurityJoe",
+    metaDescription: "A plain-English security guide explaining why AI models should be used and governed as tools—not trusted like people—covering data leaks, hallucinations, accountability, and practical guardrails.",
+    fullArticle: `
+      <p class="lead">If an AI assistant writes polite emails, remembers your preferences, and answers questions with total confidence, your brain naturally wants to treat it like a helpful coworker. It is a built-in human habit. We put names and personalities on things that talk back to us. When you are writing a grocery list or brainstorming dinner ideas, that habit is harmless. <strong>When you are dealing with security, privacy, or real-world decisions, treating an AI like a person is a serious risk.</strong></p>
+
+      <h2>1. Friendly Conversation Triggers Oversharing</h2>
+      <p>We are wired to share more context with someone who sounds patient, attentive, and non-judgmental. With a real teammate, you can usually tell if they are trustworthy, bound by an NDA, or allowed to see a specific file.</p>
+      <p>An AI model does not have a badge, a security clearance, or loyalty to your company. It is software running on someone else's infrastructure (unless your organization hosts a locked-down private instance). Every prompt, pasted email, spreadsheet, customer record, or firewall config you drop into a chat box is <strong>data leaving your hands</strong>. Treating a chatbot like a confidant is the fastest way to accidentally leak sensitive information—what security teams often call <em>shadow AI</em> exposure.</p>
+
+      <h2>2. Confidence Is Not Competence (or Honesty)</h2>
+      <p>When a seasoned human engineer says, <em>"Yes, that setting is secure,"</em> they are staking their reputation and experience on the answer. They know when to pause and say, <em>"Let me double-check the logs."</em></p>
+      <p>An AI model does not actually know what is true or safe. It predicts the most statistically plausible next word based on patterns in its training data. That means it can invent a fake security patch, recommend an outdated encryption setting, or subtly introduce a bug into code—all while sounding calm, polite, and 100% certain.</p>
+
+      <div class="article-callout">
+        <strong>The CyberSecurity Joe Rule of Thumb:</strong><br>
+        Treat every AI output like it came from an enthusiastic intern with no security clearance and unlimited confidence. Helpful for a first draft—never approved without a human checking the work.
+      </div>
+
+      <h2>3. An AI Cannot Be Held Accountable</h2>
+      <p>When something goes wrong in cybersecurity—a misconfigured cloud bucket, a leaked credential, a bad policy sent to staff—someone has to own the mistake, fix it, and answer for the impact.</p>
+      <p>You cannot give an AI a performance review, revoke its corporate trust on principle, or ask it to take responsibility in front of a customer or regulator. Accountability <em>always</em> stays with the human being who ran the prompt, copied the output, and hit send or deploy. If you hand decision-making authority to a tool just because it sounds smart, you are giving away control while keeping 100% of the blame.</p>
+
+      <h2>4. Tools Have Attack Surfaces—People Have Judgment</h2>
+      <p>From a security standpoint, AI models can be manipulated in ways people are not. <strong>Prompt injection</strong> attacks hide sneaky instructions inside emails, web pages, or documents that tell an AI assistant to ignore its rules, leak data, or take unintended actions. A trained employee might spot a weird note at the bottom of an invoice and raise a red flag. A connected AI agent with too many permissions might simply obey it.</p>
+      <p>That is why security teams apply the same principle to AI that they apply to any other software tool: <strong>least privilege</strong>. Give it only the access it strictly needs to do its job—never blanket access to your inbox, passwords, or production systems.</p>
+
+      <h2>5 Practical Rules for Using AI Responsibly</h2>
+      <p>You do not need to avoid AI to stay safe. You just need to keep it in the right lane—as a sharp, fast power tool under human supervision:</p>
+      <ol>
+        <li><strong>Keep sensitive data out of public chats:</strong> Never paste passwords, API keys, private customer records, medical details, or confidential internal docs into a consumer AI tool. Use approved, enterprise-protected tools if your job requires handling sensitive data.</li>
+        <li><strong>Verify before you trust:</strong> Double-check facts, security configurations, links, code snippets, and legal or compliance advice against authoritative primary sources.</li>
+        <li><strong>Strip out the "person" mindset:</strong> Don't ask an AI to <em>"make the final call."</em> Ask it to draft, summarize, brainstorm, or flag options—then apply your own judgment.</li>
+        <li><strong>Lock down permissions:</strong> If you use AI agents or browser/email integrations, grant the smallest possible permissions and require human approval before sending messages, deleting files, or changing settings.</li>
+        <li><strong>Document human review:</strong> In work environments, make it clear that the person who ships the work is responsible for verifying it—whether AI helped draft it or not.</li>
+      </ol>
+
+      <div class="article-summary-box">
+        <h3>Key Takeaways</h3>
+        <ul>
+          <li><strong>Fluency isn't judgment:</strong> AI models generate plausible text using math and patterns—they do not have loyalty, self-awareness, or real-world understanding.</li>
+          <li><strong>Stop oversharing:</strong> Treating a chatbot like a trusted coworker leads to accidental data leaks; treat every prompt like an external upload unless you know it is private and approved.</li>
+          <li><strong>Keep humans in charge:</strong> Verify outputs, limit AI permissions with least privilege, and remember that accountability always belongs to the person behind the keyboard.</li>
+        </ul>
+      </div>
+    `
+  },
+  {
     title: "Wiring vs. Wetware: How AI Compares to the Human Nervous System",
     slug: "ai-vs-human-nervous-system",
     author: {
