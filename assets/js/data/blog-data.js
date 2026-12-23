@@ -5,6 +5,72 @@
 
 const CS_BLOG_DATA = [
   {
+    title: "What Is \"Declauding\"? Inside the Backlash Over Anthropic's AI Guardrails",
+    slug: "declauding-anthropic-guardrails-consumer-vs-internal",
+    author: {
+      name: "CyberSecurity Joe",
+      role: "Information Systems Security Manager (ISSM)",
+      avatar: "assets/images/logo.png"
+    },
+    publishDate: "December 23, 2026",
+    isoDate: "2026-12-23",
+    readTime: "6 min read",
+    isFeatured: false,
+    categories: ["AI Safety", "Everyday Defense"],
+    tags: ["Anthropic", "Claude", "DeClaude", "AI Guardrails", "AI Policy", "Open Source", "Vendor Lock-In"],
+    featuredImage: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
+    excerpt: "Developers are rallying behind \"declauding\" after Anthropic restricted public Claude models from helping with core AI research—while keeping its own internal models exempt. Here is what happened and why it matters for anyone relying on AI tools.",
+    seoTitle: "What Is \"Declauding\"? Anthropic's Guardrails Explained | CyberSecurityJoe",
+    metaDescription: "A plain-English breakdown of the #DeClaude movement, Anthropic's differing guardrails for consumer vs. internal AI models, and how to avoid AI vendor lock-in.",
+    fullArticle: `
+      <p class="lead">If you have seen developers talking about <strong>"declauding"</strong> or <strong>#DeClaude</strong> lately, it is not about a new security breach or a leaked password database. It is about trust, control, and who gets to use the sharpest version of an AI tool. The controversy erupted after Anthropic rolled out new guardrails that restrict its public-facing and API models from helping with foundational AI research—while leaving its own internal research models exempt from those same limits.</p>
+
+      <h2>What Actually Happened?</h2>
+      <p>Starting with updates to flagship models like Claude Opus and training variants such as Fable 5.2, Anthropic introduced policies and automated filters designed to stop consumer and API users from using Claude to advance large language model (LLM) pre-training research. That includes everyday technical topics for AI builders, such as:</p>
+      <ul>
+        <li>Training data construction</li>
+        <li>Tokenizers and model architectures</li>
+        <li>Optimizers and scaling laws</li>
+      </ul>
+      <p>When a user or developer asks a question that trips these guardrails, the system steps in—either refusing the request outright or routing and downgrading the prompt to an older, less capable model variant.</p>
+      <p>The backlash did not start solely because of the restriction itself. It boiled over because of the <strong>double standard</strong>: while outside developers are boxed out of using Claude to explore frontier AI techniques, Anthropic's own internal research models remain exempt so the company can continue using AI to build its next generation of AI—often called the "research flywheel."</p>
+
+      <h2>Reality vs. Hype: Safety Measure or Gatekeeping?</h2>
+      <p>From Anthropic's perspective, the goal is responsible scaling: preventing external actors from easily using frontier models as "compute multipliers" to build even more powerful systems without safety checks.</p>
+      <p>To many developers, however, this looks less like pure safety and more like pulling up the ladder. The frustration also builds on earlier friction in mid-2026, when users discovered undocumented, silent guardrails that occasionally degraded coding and logic outputs without warning. Even though Anthropic later made fallbacks more visible, the trust deficit stayed.</p>
+      <p>In response, the <strong>#DeClaude</strong> movement quickly moved from social media threads into concrete action:</p>
+      <ul>
+        <li><strong>Platform migration:</strong> Developers and startups are shifting workflows to competitors like OpenAI, Google Gemini, or locally hosted open-weight models.</li>
+        <li><strong>New open-source licenses:</strong> Some maintainers introduced <code>MIT + NO CLAUDE</code> (<code>MITNC-1.0</code>) terms explicitly barring Anthropic and its models from harvesting or training on their repositories.</li>
+        <li><strong>"Declauded" badges:</strong> Projects are flagging that their codebases and pipelines have been scrubbed of Anthropic dependencies.</li>
+      </ul>
+
+      <div class="article-callout">
+        <strong>The CyberSecurity Joe Rule of Thumb:</strong><br>
+        Renting someone else's AI model is like renting a workshop with remote-controlled locks. The owner can change the rules, swap out your tools, or lock the drawer at any time—usually without asking you first.
+      </div>
+
+      <h2>What This Means for Everyday Users and Small Businesses</h2>
+      <p>Even if you never plan to train your own AI model, the "declauding" debate is a textbook lesson in <strong>vendor lock-in</strong> and <strong>third-party dependency risk</strong>. When a single provider controls your writing assistant, coding helper, or customer-support brain, a policy update can change what your business is allowed to do overnight.</p>
+      <p>Here are 4 practical steps to protect yourself and your team:</p>
+      <ol>
+        <li><strong>Never bet your whole workflow on one AI provider:</strong> Keep prompts, instructions, and automation templates portable so you can switch between major providers or open-weight models without starting from zero.</li>
+        <li><strong>Watch for silent quality changes:</strong> If an AI tool you rely on suddenly refuses normal tasks or gives noticeably weaker answers, check the provider's release notes and policy updates before blaming your own workflow.</li>
+        <li><strong>Read the fine print on data and licensing:</strong> Whether you publish code or feed business documents into an AI tool, know how your data can be used—and avoid putting proprietary secrets into consumer chat tiers.</li>
+        <li><strong>Know when local or open-weight tools make sense:</strong> For sensitive workflows or tasks that must stay predictable over time, running an approved open-weight model inside your own environment gives you full control over updates and guardrails.</li>
+      </ol>
+
+      <div class="article-summary-box">
+        <h3>Key Takeaways</h3>
+        <ul>
+          <li><strong>Two sets of rules:</strong> "Declauding" (#DeClaude) was sparked by Anthropic blocking public/API models from assisting with LLM pre-training research while exempting its own internal models.</li>
+          <li><strong>Real-world pushback:</strong> Developers are responding by migrating to competing models, adding "Declauded" badges to repositories, and adopting <code>MIT + NO CLAUDE</code> licenses.</li>
+          <li><strong>The security lesson:</strong> Treat hosted AI like any other cloud vendor—avoid single-vendor lock-in, keep workflows portable, and remember that provider guardrails can shift overnight.</li>
+        </ul>
+      </div>
+    `
+  },
+  {
     title: "Tools, Not Teammates: Why Treating AI Like a Person Is a Security Risk",
     slug: "ai-tools-not-people-security-risk",
     author: {
