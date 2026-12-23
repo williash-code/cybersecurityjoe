@@ -5,6 +5,105 @@
 
 const CS_BLOG_DATA = [
   {
+    title: "When Hackers Use AI Assistants: What 'Agentic' Attacks Mean for Everyday Users",
+    slug: "when-hackers-use-ai-assistants-agentic-attacks",
+    author: {
+      name: "CyberSecurity Joe",
+      role: "Information Systems Security Manager (ISSM)",
+      avatar: "assets/images/logo.png"
+    },
+    publishDate: "December 23, 2026",
+    isoDate: "2026-12-23",
+    readTime: "5 min read",
+    isFeatured: true,
+    categories: ["AI Safety", "Everyday Defense"],
+    tags: ["AI Threats", "Agentic AI", "Everyday Defense", "MFA"],
+    featuredImage: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80",
+    excerpt: "Criminals are now using AI tools to automate the slow, tedious parts of hacking. Here is what that actually means for you—and the simple habits that still stop them cold.",
+    seoTitle: "When Hackers Use AI Assistants: Agentic Attacks Explained | CyberSecurityJoe",
+    metaDescription: "Learn how attackers use agentic AI frameworks like ARTEX to speed up cyberattacks, and the four simple habits that still stop automated sweeps.",
+    fullArticle: `
+      <p class="lead">If you have seen headlines this month about "autonomous AI hackers," it is easy to imagine science-fiction robots breaking into banks overnight. The reality is less dramatic, but it is still important to understand. In late 2026, security alerts—including warnings from regulators like the NY DFS and the U.S. Justice Department emergency alert breach—showed attackers using automated AI toolkits like <em>ARTEX</em> to speed up their work.</p>
+
+      <h2>The Reality Behind the Headline</h2>
+      <p>Think of an old-fashioned burglar checking every door on a street by hand. It takes time. Now imagine that burglar has a fast assistant who checks a thousand doors in ten minutes and hands back a list of the ones left unlocked. That is what "agentic AI" does for cybercriminals. It automates the boring parts—scanning for outdated software, testing weak passwords, and organizing stolen files—shrinking the gap between a bug being announced and criminals exploiting it down to hours.</p>
+
+      <h2>How Defenders Are Fighting Back</h2>
+      <p>Security teams are not standing still. Modern defense increasingly relies on faster patching clocks, automated monitoring that spots unusual login behavior in real time, and stricter rules like CISA's Binding Operational Directive (BOD 26-04), which gives federal agencies as little as three days to fix actively exploited flaws such as critical Cisco, VMware, SAP, and Microsoft ASP.NET vulnerabilities.</p>
+
+      <div class="article-callout">
+        <strong>The CyberSecurity Joe Golden Rule:</strong><br>
+        AI makes attackers <em>faster</em>, not invincible. It still looks for the easiest open door—so basic hygiene like automatic updates and multi-factor authentication puts you ahead of most automated sweeps.
+      </div>
+
+      <h2>4 Practical Rules You Can Use Today</h2>
+      <ol>
+        <li><strong>Turn on automatic updates:</strong> On your phone, laptop, and home router, let security patches install automatically so "unlocked doors" close before automated scanners find them.</li>
+        <li><strong>Use passkeys or an authenticator app:</strong> Automated attacks love stolen passwords. Multi-factor authentication (MFA) stops a thief even if they have your login details.</li>
+        <li><strong>Give every account a unique password:</strong> A password manager removes the temptation to reuse passwords across shopping, banking, and email sites.</li>
+        <li><strong>Freeze your credit if you haven't already:</strong> If your personal info ever leaks in a third-party breach, a credit freeze keeps scammers from opening accounts in your name.</li>
+      </ol>
+
+      <div class="article-summary-box">
+        <h3>Key Takeaways</h3>
+        <ul>
+          <li>Agentic AI frameworks automate reconnaissance and vulnerability scanning, shrinking patch windows to hours.</li>
+          <li>Attackers still rely heavily on basic flaws like unpatched software and weak or reused passwords.</li>
+          <li>Automatic updates, unique passwords, and MFA remain your strongest everyday defenses.</li>
+        </ul>
+      </div>
+    `
+  },
+  {
+    title: "Why You Get Breached When You Did Nothing Wrong: Understanding Third-Party Data Leaks",
+    slug: "why-you-get-breached-third-party-data-leaks",
+    author: {
+      name: "CyberSecurity Joe",
+      role: "Information Systems Security Manager (ISSM)",
+      avatar: "assets/images/logo.png"
+    },
+    publishDate: "December 23, 2026",
+    isoDate: "2026-12-23",
+    readTime: "5 min read",
+    isFeatured: false,
+    categories: ["Everyday Defense", "How-To"],
+    tags: ["Data Breaches", "Supply Chain", "Privacy", "Identity Protection"],
+    featuredImage: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80",
+    excerpt: "From global e-commerce review tools to fitness apps, the biggest data breaches of late 2026 hit companies behind the scenes. Here is how to protect yourself when you never even signed up with them.",
+    seoTitle: "Third-Party Data Leaks Explained: How to Protect Yourself | CyberSecurityJoe",
+    metaDescription: "Understand why third-party vendor breaches like Yotpo, Yazio, and Woolworths expose your data even when you do everything right, plus 3 simple ways to shrink your risk.",
+    fullArticle: `
+      <p class="lead">It is one of the most frustrating emails you can get: a notice saying your personal information was exposed at a company you have never heard of. Recent incidents—like the widespread <em>Yotpo</em> e-commerce reviews breach affecting major retailers, along with breaches at the <em>Yazio</em> fitness app (26.5 million users) and <em>Woolworths</em> (roughly 14 million loyalty records)—highlight a growing reality: most modern breaches happen through third-party vendors and stolen credentials, not a mistake you made.</p>
+
+      <h2>The "Restaurant Supplier" Analogy</h2>
+      <p>Imagine you buy groceries from your favorite local store. You trust the store—but the store uses a separate company to process loyalty cards, another to collect product reviews, and another to analyze sales data. If one of those behind-the-scenes partners gets hit, your name, email, or phone number can leak even though the main store's front door was locked. As security experts put it, attackers increasingly <em>log in rather than break in</em> by using compromised partner credentials.</p>
+
+      <h2>What Is Usually Exposed (and What Usually Isn't)</h2>
+      <p>In many third-party leaks, attackers grab contact details—names, emails, phone numbers, dates of birth, or loyalty IDs—rather than credit card numbers. That is good news for your immediate bank balance, but it does mean you may see more convincing phishing texts and emails referencing a real store you actually use.</p>
+
+      <div class="article-callout">
+        <strong>The CyberSecurity Joe Golden Rule:</strong><br>
+        Treat every breach notice as a reminder to stay skeptical of unexpected texts and emails—especially ones that know your name or mention a store you really shop at.
+      </div>
+
+      <h2>3 Simple Steps to Shrink Your Risk</h2>
+      <ol>
+        <li><strong>Stop handing out unnecessary details:</strong> When a store or app asks for your real birthday, phone number, or full address and it isn't required, skip it or use an alternate email alias.</li>
+        <li><strong>Watch for "follow-up" phishing:</strong> After a major breach, scammers send fake messages pretending to be the affected brand asking you to "verify your account" or "claim a refund." Never click the link—go directly to the company's real website or app.</li>
+        <li><strong>Delete accounts you no longer use:</strong> Old fitness apps, unused shopping accounts, and forgotten loyalty programs still hold your data. Closing them reduces how many places can leak it later.</li>
+      </ol>
+
+      <div class="article-summary-box">
+        <h3>Key Takeaways</h3>
+        <ul>
+          <li>Third-party vendors and compromised credentials drive many of today's largest consumer data breaches.</li>
+          <li>Even when payment details stay safe, leaked emails and phone numbers fuel targeted phishing scams.</li>
+          <li>Minimizing shared data, pruning old accounts, and verifying messages directly keep the fallout small.</li>
+        </ul>
+      </div>
+    `
+  },
+  {
     title: "When a Prompt Is the Malware: Leaked AI Chat Titles, Proxy Flaws, and How to Lock Down Your AI Tools",
     slug: "ai-prompt-malware-chat-leaks-encrypted-inference-guide-2026",
     author: {
