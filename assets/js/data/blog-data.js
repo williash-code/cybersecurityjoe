@@ -69,7 +69,7 @@ const CS_BLOG_DATA = [
     isFeatured: false,
     categories: ["Gaming", "Everyday Defense"],
     tags: ["Project Canis", "PS6", "AMD RDNA 5", "Sony", "Handheld Gaming"],
-    featuredImage: "https://images.unsplash.com/photo-1592155931584-901ac1576e5e?auto=format&fit=crop&w=1200&q=80",
+    featuredImage: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80",
     excerpt: "Leaks point to \"Project Canis,\" a true standalone PlayStation handheld built for the PS6 era. Here is the plain-English breakdown of the rumored specs, timeline, and how to separate real leaks from hype.",
     seoTitle: "Project Canis Explained: Sony's Rumored Next-Gen Handheld | CyberSecurityJoe",
     metaDescription: "What we actually know about Sony's rumored Project Canis standalone PlayStation handheld—leaked AMD Zen 6 and RDNA 5 specs, late 2027–2028 window, and how to avoid fake pre-order scams.",
