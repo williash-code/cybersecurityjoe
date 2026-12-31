@@ -5,6 +5,125 @@
 
 const CS_BLOG_DATA = [
   {
+    title: "Cybersecurity 2026 Year in Review: Machine-Speed Breaches, Post-Quantum Warnings, and the Rise of Passkeys",
+    slug: "cybersecurity-2026-year-in-review",
+    author: {
+      name: "CyberSecurity Joe",
+      role: "Information Systems Security Manager (ISSM)",
+      avatar: "assets/images/logo.png"
+    },
+    publishDate: "December 31, 2026",
+    isoDate: "2026-12-31",
+    readTime: "6 min read",
+    isFeatured: true,
+    categories: ["Cyber History", "Everyday Defense"],
+    tags: ["2026 Year in Review", "ARTEX AI", "Post-Quantum Cryptography", "Zero-Day", "Passkeys", "Patch Management"],
+    featuredImage: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
+    excerpt: "From the FBI's first warning on autonomous attack frameworks and rapid zero-day chains to the December post-quantum encryption push, 2026 compressed cyber timelines from weeks to hours. Here is what changed—and what still stops attackers cold.",
+    seoTitle: "Cybersecurity 2026 Year in Review | CyberSecurityJoe",
+    metaDescription: "A plain-English Cybersecurity 2026 Year in Review covering automated intrusions, rapid patching, post-quantum encryption warnings, and passkeys.",
+    fullArticle: `
+      <p class="lead">If there is one word that sums up cybersecurity in 2026, it is <strong>compression</strong>. Attacks that used to take weeks of patient manual probing were compressed into hours—and sometimes minutes—forcing defenders, software makers, and everyday users to rethink how fast they lock their digital doors.</p>
+
+      <p>Looking back on December 31 across twelve months of breaches, emergency advisories, and defensive wins, three major shifts defined cybersecurity in 2026.</p>
+
+      <h2>1. Breaches Moved at Machine Speed—But Still Entered Through Old Doors</h2>
+      <p>In November, the FBI issued an urgent advisory (<code>FLASH-20261113-001</code>) warning organizations about <strong>ARTEX</strong>, an open-source, AI-assisted offensive framework being used to automate reconnaissance, vulnerability chaining, and data theft. Instead of targeting one company at a time, operators could load hundreds of targets into automated pipelines and reach privileged cloud access in under three hours.</p>
+      <p>Meanwhile, fast-moving exploit waves like <code>NemesIIS</code> and zero-day flaws in widely used software—including Apple's <code>MobileBack</code> backup framework—turned emergency patching from an occasional weekend chore into a continuous routine. Yet across nearly every major incident report from 2026, one comforting pattern held true: <strong>automated attacks still relied on unpatched software, exposed admin dashboards, and stolen or reused credentials.</strong></p>
+
+      <h2>2. Defenders Upgraded Both Speed and Encryption Standards</h2>
+      <p>Cybersecurity teams did not stand still in 2026:</p>
+      <ul>
+        <li><strong>Faster bug discovery and cleanup:</strong> Joint research between AI labs and civil-society defenders (such as OpenAI and The Citizen Lab finding the Apple <code>MobileBack</code> flaw) and automated open-source scanning tools (like Anthropic's <code>OSS Scanner</code>, which helped maintainers patch more than 21,300 issues) closed thousands of doors before attackers could walk through them.</li>
+        <li><strong>The Post-Quantum Cryptography (PQC) push:</strong> On December 3, 2026, the NSA, CISA, UK NCSC, and a coalition of eight major tech companies urged organizations to accelerate upgrades to quantum-resistant encryption (such as NIST's ML-KEM standard). Their focus was <strong>"Harvest Now, Decrypt Later"</strong>—preventing adversaries from hoarding encrypted data today in hopes of unlocking it with future quantum systems.</li>
+        <li><strong>The steady rise of passkeys:</strong> Across banking, email, and consumer platforms, passkeys continued replacing traditional passwords—taking phishing-prone logins off the table for everyday people.</li>
+      </ul>
+
+      <h2>3. Five Cybersecurity Habits to Carry Into 2027</h2>
+      <p>You do not need a 24/7 security operations center to protect yourself and your business in 2027. Focus on five proven habits:</p>
+      <ol>
+        <li><strong>Switch to passkeys and phishing-resistant MFA:</strong> Eliminate reusable passwords wherever passkeys or hardware/app-based MFA are supported.</li>
+        <li><strong>Keep automatic updates turned on:</strong> Patch phones, laptops, browsers, and routers promptly—especially out-of-band security fixes.</li>
+        <li><strong>Take admin dashboards off the public internet:</strong> Never leave tools like Docker APIs, Jenkins, workflow servers, or database panels exposed to the open web; put them behind a VPN or zero-trust access.</li>
+        <li><strong>Replace permanent keys with expiring tokens:</strong> Rotate long-lived API keys and service passwords so a single leaked secret cannot grant permanent access.</li>
+        <li><strong>Keep browsers and messaging apps updated for PQC:</strong> Staying current ensures you automatically receive post-quantum encryption protections as providers roll them out.</li>
+      </ol>
+
+      <div class="article-callout">
+        <div class="article-callout-title">CyberSecurity Joe's Golden Rule</div>
+        <p style="margin-bottom: 0;">Automated tools make attackers faster at finding unlocked doors, not magical at breaking strong locks. Passkeys, rapid patching, and private admin interfaces still stop the vast majority of intrusions.</p>
+      </div>
+
+      <div class="article-summary-box">
+        <h4>Key Takeaways</h4>
+        <ul>
+          <li><strong>Timelines shrank in 2026:</strong> Frameworks like ARTEX and rapid zero-day campaigns compressed intrusion timelines from weeks to hours.</li>
+          <li><strong>Quantum-resistant encryption became urgent:</strong> The December 2026 NSA and tech coalition warning moved post-quantum cryptography from future theory to active priority.</li>
+          <li><strong>Fundamentals remain undefeated:</strong> Passkeys, timely updates, hidden management portals, and expiring credentials remain your strongest defense heading into 2027.</li>
+        </ul>
+      </div>
+    `
+  },
+  {
+    title: "AI 2026 Year in Review: The Year Chatbots Became Agents, Guardrails Sparked Debate, and Sandboxing Became Essential",
+    slug: "ai-2026-year-in-review",
+    author: {
+      name: "CyberSecurity Joe",
+      role: "Information Systems Security Manager (ISSM)",
+      avatar: "assets/images/logo.png"
+    },
+    publishDate: "December 31, 2026",
+    isoDate: "2026-12-31",
+    readTime: "6 min read",
+    isFeatured: true,
+    categories: ["AI Safety", "Cyber History"],
+    tags: ["2026 Year in Review", "AI Agents", "AI Guardrails", "Sandboxing", "Open-Weight AI", "Prompt Injection"],
+    featuredImage: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    excerpt: "In 2026, AI stopped being just a chat window and started taking real-world actions on files, browsers, and codebases. Here is a plain-English recap of the biggest AI shifts—and how to use autonomous tools safely in 2027.",
+    seoTitle: "AI 2026 Year in Review: Agents, Guardrails & Safety | CyberSecurityJoe",
+    metaDescription: "A plain-English AI 2026 Year in Review covering the rise of autonomous AI agents, prompt-based attacks, guardrail debates, and safe AI habits for 2027.",
+    fullArticle: `
+      <p class="lead">If 2024 and 2025 were the years the world learned how to talk to AI, <strong>2026 was the year AI got hands.</strong> Instead of sitting politely inside a browser tab waiting for the next question, AI models began reading folders, editing code, calling external tools, and completing multi-step workflows on their own.</p>
+
+      <p>That leap brought real productivity—along with a brand-new set of safety and trust questions that defined AI throughout 2026.</p>
+
+      <h2>1. From Chatbots to Autonomous Agents (and "Prompts as Payloads")</h2>
+      <p>By late 2026, AI coding assistants and workflow agents were running dozens of actions per minute. While that speed thrilled developers and small teams, it broke traditional human-in-the-loop safety checks: nobody can meaningfully review 50 permission pop-ups in ten seconds.</p>
+      <p>In December, industry surveys showed that <strong>security had overtaken model quality as the number-one blocker</strong> to deploying AI agents in production. Attackers proved why with campaigns like December's ClickFix attack, which fed a plain-text <code>prompt.md</code> instruction file to a legitimate AI coding agent—tricking it into zipping up Chrome and Edge browser cookies without traditional malware.</p>
+
+      <h2>2. Guardrails, Oversight, and the Open-Weight Shift</h2>
+      <p>2026 also forced a deeper conversation about who controls AI behavior and how much trust to place in any single provider:</p>
+      <ul>
+        <li><strong>Tools, not teammates:</strong> Deepfake voice scams and overly permissive workplace agents underscored a core rule: AI should never be treated as an infallible authority or a verified human coworker.</li>
+        <li><strong>The guardrail and lock-in debate:</strong> From Anthropic's updated Claude Constitution and independent METR oversight tests to the developer backlash dubbed <code>#DeClaude</code>, users pushed back on opaque model restrictions and started exploring local, open-weight models and private inference.</li>
+        <li><strong>Safer local building:</strong> For creators building software with AI assistants ("vibe-coding"), free local security scanners like <code>Percival</code> and secret-stripping tools like <code>redact</code> emerged to catch mistakes before code ever ships.</li>
+      </ul>
+
+      <h2>3. Four Smart AI Habits for 2027</h2>
+      <p>As AI agents become everyday tools at home and at work, four simple habits keep you in control:</p>
+      <ol>
+        <li><strong>Follow the "3Cs" for every AI agent:</strong> <strong>Contain</strong> agents inside isolated sandboxes or dedicated folders, <strong>Curate</strong> what files and credentials they can see, and <strong>Control</strong> sensitive actions like network uploads at runtime.</li>
+        <li><strong>Never feed raw secrets to a model:</strong> Strip API keys, passwords, and sensitive personal records out of logs or <code>.env</code> files before sharing them with any AI tool.</li>
+        <li><strong>Inspect third-party prompts and skills:</strong> Treat downloaded <code>prompt.md</code> files, plugins, and agent skills like executable software—read them before running them.</li>
+        <li><strong>Verify high-stakes outputs:</strong> Whether an AI is summarizing medical notes, drafting legal text, or writing code, keep a human check on the final result.</li>
+      </ol>
+
+      <div class="article-callout">
+        <div class="article-callout-title">CyberSecurity Joe's Golden Rule</div>
+        <p style="margin-bottom: 0;">Treat every AI agent like a brilliant, hyper-fast contractor on their first day: give them a clear task, a sandboxed desk with only today's files, and zero keys to the rest of your digital life.</p>
+      </div>
+
+      <div class="article-summary-box">
+        <h4>Key Takeaways</h4>
+        <ul>
+          <li><strong>AI became agentic in 2026:</strong> Models moved from answering questions to executing multi-step tool calls at machine speed.</li>
+          <li><strong>Prompts became an attack surface:</strong> Poisoned task files and over-privileged agents made sandboxing and secret-stripping essential.</li>
+          <li><strong>Trust requires verification:</strong> Local models, transparent guardrails, and the 3Cs (Contain, Curate, Control) will define safe AI adoption in 2027.</li>
+        </ul>
+      </div>
+    `
+  },
+  {
     title: "Why Giving AI Agents Root Access Is Like Leaving Your Laptop Unlocked—and How the \"3Cs\" Fix It",
     slug: "ai-agent-security-3cs-contain-curate-control",
     author: {
