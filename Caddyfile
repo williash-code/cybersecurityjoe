@@ -24,3 +24,8 @@ mail.cybersecurityjoe.com, mail.chrisjohnarts.com, mail.mazzyblue.com, mail.mana
         }
     }
 }
+
+tailscale.cybersecurityjoe.com {
+    bind 2.25.150.251 2a02:4780:75:df5e::1
+    reverse_proxy 127.0.0.1:8088
+}
