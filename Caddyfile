@@ -4,14 +4,17 @@
 }
 
 http://www.cybersecurityjoe.com, http://cybersecurityjoe.com, http://2.25.150.251 {
+    bind 2.25.150.251 2a02:4780:75:df5e::1
     reverse_proxy 127.0.0.1:8082
 }
 
 www.cybersecurityjoe.com, cybersecurityjoe.com {
+    bind 2.25.150.251 2a02:4780:75:df5e::1
     reverse_proxy 127.0.0.1:8082
 }
 
 mail.cybersecurityjoe.com, mail.chrisjohnarts.com, mail.mazzyblue.com, mail.manassasartguild.com, mail.pbsstudios.com, mail.foxandtherose.com, mail.christineeber.com, mail.foxandtherosetherapy.com, mail.shanecwilliams.com {
+    bind 2.25.150.251 2a02:4780:75:df5e::1
     reverse_proxy https://127.0.0.1:8443 {
         header_up Host {host}
         header_up X-Real-IP {remote_host}
